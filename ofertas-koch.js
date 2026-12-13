@@ -1,6 +1,6 @@
 // Gerado por get-ofertas.py; não edite à mão.
 window.OFERTAS_KOCH = {
- "atualizado": "12/12/2026 21:35",
+ "atualizado": "13/12/2026 09:15",
  "itens": [
   {
    "item": "Ovos",
@@ -114,6 +114,10 @@ window.OFERTAS_KOCH = {
     [
      "2026-12-12",
      0.533
+    ],
+    [
+     "2026-12-13",
+     0.533
     ]
    ],
    "opcoes": [
@@ -221,7 +225,7 @@ window.OFERTAS_KOCH = {
     "produto": "CARNE MOIDA BOVINA KROTH CONG 500G",
     "preco": 16.99,
     "porUnidade": 33.98,
-    "dia": "2026-12-12"
+    "dia": "2026-12-13"
    },
    "hist": [
     [
@@ -314,6 +318,10 @@ window.OFERTAS_KOCH = {
     ],
     [
      "2026-12-12",
+     33.98
+    ],
+    [
+     "2026-12-13",
      33.98
     ]
    ],
@@ -572,6 +580,10 @@ window.OFERTAS_KOCH = {
     [
      "2026-12-12",
      13.3167
+    ],
+    [
+     "2026-12-13",
+     13.3167
     ]
    ],
    "opcoes": [
@@ -749,6 +761,13 @@ window.OFERTAS_KOCH = {
      "cheio": 23.99,
      "porUnidade": 23.99,
      "aprov": 1.0
+    },
+    {
+     "produto": "Sobrecoxa de Frango Congelado Lar 700G",
+     "preco": 10.99,
+     "cheio": 10.99,
+     "porUnidade": 24.1538,
+     "aprov": 0.65
     },
     {
      "produto": "Filé de Peito de Frango Nat Moído 400G",
@@ -945,7 +964,7 @@ window.OFERTAS_KOCH = {
     "produto": "Iogurte Natural Holandês Embalagem 1L",
     "preco": 12.99,
     "porUnidade": 12.99,
-    "dia": "2026-12-12"
+    "dia": "2026-12-13"
    },
    "hist": [
     [
@@ -1038,6 +1057,10 @@ window.OFERTAS_KOCH = {
     ],
     [
      "2026-12-12",
+     12.99
+    ],
+    [
+     "2026-12-13",
      12.99
     ]
    ],
@@ -1226,6 +1249,10 @@ window.OFERTAS_KOCH = {
     [
      "2026-12-12",
      4.49
+    ],
+    [
+     "2026-12-13",
+     4.49
     ]
    ],
    "opcoes": [
@@ -1384,6 +1411,10 @@ window.OFERTAS_KOCH = {
     ],
     [
      "2026-12-12",
+     43.3
+    ],
+    [
+     "2026-12-13",
      43.3
     ]
    ],
@@ -1571,6 +1602,10 @@ window.OFERTAS_KOCH = {
     ],
     [
      "2026-12-12",
+     31.98
+    ],
+    [
+     "2026-12-13",
      31.98
     ]
    ],
@@ -1877,6 +1912,10 @@ window.OFERTAS_KOCH = {
     ],
     [
      "2026-12-12",
+     17.475
+    ],
+    [
+     "2026-12-13",
      17.475
     ]
    ],
@@ -2212,6 +2251,10 @@ window.OFERTAS_KOCH = {
     [
      "2026-12-12",
      4.99
+    ],
+    [
+     "2026-12-13",
+     4.99
     ]
    ],
    "opcoes": [
@@ -2343,6 +2386,10 @@ window.OFERTAS_KOCH = {
     [
      "2026-12-12",
      5.99
+    ],
+    [
+     "2026-12-13",
+     5.99
     ]
    ],
    "opcoes": [
@@ -2351,6 +2398,13 @@ window.OFERTAS_KOCH = {
      "preco": 5.99,
      "cheio": 5.99,
      "porUnidade": 5.99,
+     "aprov": 1.0
+    },
+    {
+     "produto": "Batata Escovada Kg",
+     "preco": 7.49,
+     "cheio": 7.49,
+     "porUnidade": 7.49,
      "aprov": 1.0
     },
     {
@@ -2481,6 +2535,10 @@ window.OFERTAS_KOCH = {
     [
      "2026-12-12",
      4.99
+    ],
+    [
+     "2026-12-13",
+     4.99
     ]
    ],
    "opcoes": [
@@ -2604,6 +2662,10 @@ window.OFERTAS_KOCH = {
     ],
     [
      "2026-12-12",
+     7.99
+    ],
+    [
+     "2026-12-13",
      7.99
     ]
    ],
@@ -2742,6 +2804,10 @@ window.OFERTAS_KOCH = {
     ],
     [
      "2026-12-12",
+     4.99
+    ],
+    [
+     "2026-12-13",
      4.99
     ]
    ],
@@ -2887,6 +2953,10 @@ window.OFERTAS_KOCH = {
     ],
     [
      "2026-12-12",
+     35.2824
+    ],
+    [
+     "2026-12-13",
      35.2824
     ]
    ],
@@ -3040,6 +3110,10 @@ window.OFERTAS_KOCH = {
     [
      "2026-12-12",
      22.3
+    ],
+    [
+     "2026-12-13",
+     22.3
     ]
    ],
    "opcoes": [
@@ -3091,7 +3165,7 @@ window.OFERTAS_KOCH = {
     "produto": "Tomate Kg",
     "preco": 19.99,
     "porUnidade": 19.99,
-    "dia": "2026-12-12"
+    "dia": "2026-12-13"
    },
    "hist": [
     [
@@ -3184,6 +3258,10 @@ window.OFERTAS_KOCH = {
     ],
     [
      "2026-12-12",
+     19.99
+    ],
+    [
+     "2026-12-13",
      19.99
     ]
    ],
@@ -3365,6 +3443,10 @@ window.OFERTAS_KOCH = {
     [
      "2026-12-12",
      5.29
+    ],
+    [
+     "2026-12-13",
+     5.29
     ]
    ],
    "opcoes": [
@@ -3531,6 +3613,10 @@ window.OFERTAS_KOCH = {
     [
      "2026-12-12",
      7.99
+    ],
+    [
+     "2026-12-13",
+     7.99
     ]
    ],
    "opcoes": [
@@ -3662,6 +3748,10 @@ window.OFERTAS_KOCH = {
     [
      "2026-12-12",
      6.99
+    ],
+    [
+     "2026-12-13",
+     6.99
     ]
    ],
    "opcoes": [
@@ -3677,6 +3767,13 @@ window.OFERTAS_KOCH = {
      "preco": 6.99,
      "cheio": 6.99,
      "porUnidade": 6.99,
+     "aprov": 1.0
+    },
+    {
+     "produto": "Manga Espada Paulisul 700G",
+     "preco": 14.99,
+     "cheio": 14.99,
+     "porUnidade": 21.4143,
      "aprov": 1.0
     }
    ]
@@ -3792,6 +3889,10 @@ window.OFERTAS_KOCH = {
     ],
     [
      "2026-12-12",
+     7.99
+    ],
+    [
+     "2026-12-13",
      7.99
     ]
    ],
@@ -3923,6 +4024,10 @@ window.OFERTAS_KOCH = {
     ],
     [
      "2026-12-12",
+     4.79
+    ],
+    [
+     "2026-12-13",
      4.79
     ]
    ],
@@ -4061,6 +4166,10 @@ window.OFERTAS_KOCH = {
     ],
     [
      "2026-12-12",
+     29.3529
+    ],
+    [
+     "2026-12-13",
      29.3529
     ]
    ],
@@ -4298,6 +4407,10 @@ window.OFERTAS_KOCH = {
     [
      "2026-12-12",
      8.8778
+    ],
+    [
+     "2026-12-13",
+     8.8778
     ]
    ],
    "opcoes": [
@@ -4349,7 +4462,7 @@ window.OFERTAS_KOCH = {
     "produto": "Café Nescafé Dolce Gusto Kopenhagen com 10 unidades",
     "preco": 16.99,
     "porUnidade": 16.99,
-    "dia": "2026-12-12"
+    "dia": "2026-12-13"
    },
    "hist": [
     [
@@ -4443,6 +4556,10 @@ window.OFERTAS_KOCH = {
     [
      "2026-12-12",
      16.99
+    ],
+    [
+     "2026-12-13",
+     16.99
     ]
    ],
    "opcoes": [
@@ -4451,20 +4568,6 @@ window.OFERTAS_KOCH = {
      "preco": 16.99,
      "cheio": 24.99,
      "porUnidade": 16.99,
-     "aprov": 1.0
-    },
-    {
-     "produto": "Café Caboclo Tradicional 500G",
-     "preco": 19.99,
-     "cheio": 26.99,
-     "porUnidade": 39.98,
-     "aprov": 1.0
-    },
-    {
-     "produto": "Café Caboclo Extra Forte 500G",
-     "preco": 19.99,
-     "cheio": 26.99,
-     "porUnidade": 39.98,
      "aprov": 1.0
     },
     {
@@ -4482,17 +4585,17 @@ window.OFERTAS_KOCH = {
      "aprov": 1.0
     },
     {
-     "produto": "Café Melitta Extra Forte Caixa 500G",
-     "preco": 22.99,
-     "cheio": 29.99,
-     "porUnidade": 45.98,
+     "produto": "Café Caboclo Tradicional 500G",
+     "preco": 21.99,
+     "cheio": 26.99,
+     "porUnidade": 43.98,
      "aprov": 1.0
     },
     {
-     "produto": "Café Tradicional Vácuo Melitta 500G",
-     "preco": 22.99,
-     "cheio": 29.99,
-     "porUnidade": 45.98,
+     "produto": "Café Caboclo Extra Forte 500G",
+     "preco": 21.99,
+     "cheio": 26.99,
+     "porUnidade": 43.98,
      "aprov": 1.0
     },
     {
@@ -4517,6 +4620,13 @@ window.OFERTAS_KOCH = {
      "aprov": 1.0
     },
     {
+     "produto": "Café Melitta Extra Forte Caixa 500G",
+     "preco": 24.99,
+     "cheio": 29.99,
+     "porUnidade": 49.98,
+     "aprov": 1.0
+    },
+    {
      "produto": "Café Pilão Extra Forte Pacote 500G",
      "preco": 24.99,
      "cheio": 28.99,
@@ -4534,6 +4644,13 @@ window.OFERTAS_KOCH = {
      "produto": "Café Pilão Tradicional Pacote 500G",
      "preco": 24.99,
      "cheio": 28.99,
+     "porUnidade": 49.98,
+     "aprov": 1.0
+    },
+    {
+     "produto": "Café Tradicional Vácuo Melitta 500G",
+     "preco": 24.99,
+     "cheio": 29.99,
      "porUnidade": 49.98,
      "aprov": 1.0
     },
@@ -5232,12 +5349,6 @@ window.OFERTAS_KOCH = {
      "equiv": 29.97
     },
     {
-     "produto": "Lava Roupas Líquido Omo Lavagem Perfeita 1,8l",
-     "preco": 18.99,
-     "cheio": 28.99,
-     "equiv": 31.65
-    },
-    {
      "produto": "Lava Roupas Girando Sol Coco e Baunilha 1 Litro",
      "preco": 10.59,
      "cheio": 14.99,
@@ -5350,6 +5461,12 @@ window.OFERTAS_KOCH = {
      "preco": 15.99,
      "cheio": 15.99,
      "equiv": 47.97
+    },
+    {
+     "produto": "Lava Roupas Líquido Omo Lavagem Perfeita 1,8l",
+     "preco": 28.99,
+     "cheio": 28.99,
+     "equiv": 48.32
     },
     {
      "produto": "Sabão Líquido OMO Roupas Finas e Delicadas Original 900 ml",
@@ -6016,17 +6133,11 @@ window.OFERTAS_KOCH = {
    ]
   },
   "Toalha umedecida Piquitucho, 140 un": {
-   "produto": "Toalha Umedecida Anjinho Refescante Hidratante com 100 Unidades Leve Mais Pague Menos",
-   "preco": 4.99,
-   "cheio": 10.99,
-   "equiv": 6.99,
+   "produto": "Toalha Umedecida Piquitucho Hid C/140",
+   "preco": 8.99,
+   "cheio": 11.49,
+   "equiv": 8.99,
    "opcoes": [
-    {
-     "produto": "Toalha Umedecida Anjinho Refescante Hidratante com 100 Unidades Leve Mais Pague Menos",
-     "preco": 4.99,
-     "cheio": 10.99,
-     "equiv": 6.99
-    },
     {
      "produto": "Toalha Umedecida Piquitucho Hid C/140",
      "preco": 8.99,
@@ -6050,6 +6161,12 @@ window.OFERTAS_KOCH = {
      "preco": 10.49,
      "cheio": 10.49,
      "equiv": 14.69
+    },
+    {
+     "produto": "Toalha Umedecida Anjinho Refescante Hidratante com 100 Unidades Leve Mais Pague Menos",
+     "preco": 10.99,
+     "cheio": 10.99,
+     "equiv": 15.39
     },
     {
      "produto": "Lenços Umedecidos Piquitucho Essential C/48un",
