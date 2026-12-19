@@ -1,6 +1,6 @@
 // Gerado por get-ofertas.py; não edite à mão.
 window.OFERTAS_KOCH = {
- "atualizado": "18/12/2026 09:02",
+ "atualizado": "19/12/2026 15:59",
  "itens": [
   {
    "item": "Ovos",
@@ -11,9 +11,9 @@ window.OFERTAS_KOCH = {
    "aprovRef": 1.0,
    "ref": 0.4263,
    "hoje": {
-    "produto": "Ovos Vermelhos Aurea com 18 Unidades",
-    "preco": 9.99,
-    "porUnidade": 0.555,
+    "produto": "Ovos Vermelhos com 30 Unidades",
+    "preco": 15.99,
+    "porUnidade": 0.533,
     "aprov": 1.0
    },
    "menor30": {
@@ -138,21 +138,25 @@ window.OFERTAS_KOCH = {
     [
      "2026-12-18",
      0.555
+    ],
+    [
+     "2026-12-19",
+     0.533
     ]
    ],
    "opcoes": [
+    {
+     "produto": "Ovos Vermelhos com 30 Unidades",
+     "preco": 15.99,
+     "cheio": 18.99,
+     "porUnidade": 0.533,
+     "aprov": 1.0
+    },
     {
      "produto": "Ovos Vermelhos Aurea com 18 Unidades",
      "preco": 9.99,
      "cheio": 12.99,
      "porUnidade": 0.555,
-     "aprov": 1.0
-    },
-    {
-     "produto": "Ovos Vermelhos com 30 Unidades",
-     "preco": 16.99,
-     "cheio": 18.99,
-     "porUnidade": 0.5663,
      "aprov": 1.0
     },
     {
@@ -171,13 +175,6 @@ window.OFERTAS_KOCH = {
     },
     {
      "produto": "Ovos Vermelhos Caipiras Filippsen com 20 Unidades",
-     "preco": 17.99,
-     "cheio": 17.99,
-     "porUnidade": 0.8995,
-     "aprov": 1.0
-    },
-    {
-     "produto": "Ovos Vermelhos Caipiras Free Lar com 20 Unidades",
      "preco": 17.99,
      "cheio": 17.99,
      "porUnidade": 0.8995,
@@ -230,8 +227,8 @@ window.OFERTAS_KOCH = {
    "ref": 54.975,
    "hoje": {
     "produto": "CARNE MOIDA BOVINA KROTH CONG 500G",
-    "preco": 16.99,
-    "porUnidade": 33.98,
+    "preco": 17.99,
+    "porUnidade": 35.98,
     "aprov": 1.0
    },
    "menor30": {
@@ -356,14 +353,18 @@ window.OFERTAS_KOCH = {
     [
      "2026-12-18",
      33.98
+    ],
+    [
+     "2026-12-19",
+     35.98
     ]
    ],
    "opcoes": [
     {
      "produto": "CARNE MOIDA BOVINA KROTH CONG 500G",
-     "preco": 16.99,
-     "cheio": 16.99,
-     "porUnidade": 33.98,
+     "preco": 17.99,
+     "cheio": 17.99,
+     "porUnidade": 35.98,
      "aprov": 1.0
     },
     {
@@ -379,20 +380,6 @@ window.OFERTAS_KOCH = {
      "cheio": 19.99,
      "porUnidade": 49.975,
      "aprov": 1.0
-    },
-    {
-     "produto": "COXAO MOLE BOVINO MOIDO KG",
-     "preco": 49.9,
-     "cheio": 59.9,
-     "porUnidade": 52.5263,
-     "aprov": 0.95
-    },
-    {
-     "produto": "Coxão Mole Bovino Familiar Kg Opção em Bife",
-     "preco": 49.9,
-     "cheio": 59.9,
-     "porUnidade": 52.5263,
-     "aprov": 0.95
     },
     {
      "produto": "Paleta Bovina Kg Opção Moída",
@@ -423,7 +410,21 @@ window.OFERTAS_KOCH = {
      "aprov": 0.9
     },
     {
+     "produto": "COXAO MOLE BOVINO MOIDO KG",
+     "preco": 59.9,
+     "cheio": 59.9,
+     "porUnidade": 63.0526,
+     "aprov": 0.95
+    },
+    {
      "produto": "Patinho Bovino Moido Kg",
+     "preco": 59.9,
+     "cheio": 59.9,
+     "porUnidade": 63.0526,
+     "aprov": 0.95
+    },
+    {
+     "produto": "Coxão Mole Bovino Familiar Kg Opção em Bife",
      "preco": 59.9,
      "cheio": 59.9,
      "porUnidade": 63.0526,
@@ -441,6 +442,13 @@ window.OFERTAS_KOCH = {
      "preco": 63.9,
      "cheio": 63.9,
      "porUnidade": 67.2632,
+     "aprov": 0.95
+    },
+    {
+     "produto": "Coxão Mole Bovino Atm Koch Bife Kg",
+     "preco": 64.9,
+     "cheio": 64.9,
+     "porUnidade": 68.3158,
      "aprov": 0.95
     },
     {
@@ -472,6 +480,13 @@ window.OFERTAS_KOCH = {
      "aprov": 0.95
     },
     {
+     "produto": "Coxão Mole Bovino Atm Koch 400g",
+     "preco": 32.99,
+     "cheio": 32.99,
+     "porUnidade": 86.8158,
+     "aprov": 0.95
+    },
+    {
      "produto": "Patinho Bovino Atm Koch Cubos 400g",
      "preco": 32.99,
      "cheio": 32.99,
@@ -480,6 +495,13 @@ window.OFERTAS_KOCH = {
     },
     {
      "produto": "Coxão Mole Bovino Atm Koch Cubos 400g",
+     "preco": 32.99,
+     "cheio": 32.99,
+     "porUnidade": 86.8158,
+     "aprov": 0.95
+    },
+    {
+     "produto": "Patinho Bovino Atm Koch Isca 400g",
      "preco": 32.99,
      "cheio": 32.99,
      "porUnidade": 86.8158,
@@ -623,6 +645,10 @@ window.OFERTAS_KOCH = {
     [
      "2026-12-18",
      13.15
+    ],
+    [
+     "2026-12-19",
+     13.15
     ]
    ],
    "opcoes": [
@@ -632,13 +658,6 @@ window.OFERTAS_KOCH = {
      "cheio": 9.59,
      "porUnidade": 13.15,
      "aprov": 0.6
-    },
-    {
-     "produto": "Sassami de Frango Congelado Nat 1Kg",
-     "preco": 15.99,
-     "cheio": 21.99,
-     "porUnidade": 15.99,
-     "aprov": 1.0
     },
     {
      "produto": "Sobrecoxa de Frango Macedo 1Kg",
@@ -684,9 +703,9 @@ window.OFERTAS_KOCH = {
     },
     {
      "produto": "Sassami Frango Canção 1Kg",
-     "preco": 19.49,
+     "preco": 18.99,
      "cheio": 20.99,
-     "porUnidade": 19.49,
+     "porUnidade": 18.99,
      "aprov": 1.0
     },
     {
@@ -775,6 +794,13 @@ window.OFERTAS_KOCH = {
     },
     {
      "produto": "Filezinho de Frango Sassami Seara IQF 1Kg",
+     "preco": 21.99,
+     "cheio": 21.99,
+     "porUnidade": 21.99,
+     "aprov": 1.0
+    },
+    {
+     "produto": "Sassami de Frango Congelado Nat 1Kg",
      "preco": 21.99,
      "cheio": 21.99,
      "porUnidade": 21.99,
@@ -907,6 +933,13 @@ window.OFERTAS_KOCH = {
      "aprov": 1.0
     },
     {
+     "produto": "Coxinha da Asa Frango Sadia 1Kg",
+     "preco": 16.99,
+     "cheio": 16.99,
+     "porUnidade": 33.98,
+     "aprov": 0.5
+    },
+    {
      "produto": "Sobrecoxa de Frango Macedo Resfriado 600g",
      "preco": 14.99,
      "cheio": 14.99,
@@ -996,7 +1029,7 @@ window.OFERTAS_KOCH = {
     "produto": "Iogurte Natural Holandês Embalagem 1L",
     "preco": 12.99,
     "porUnidade": 12.99,
-    "dia": "2026-12-18"
+    "dia": "2026-12-19"
    },
    "hist": [
     [
@@ -1114,6 +1147,10 @@ window.OFERTAS_KOCH = {
     [
      "2026-12-18",
      12.99
+    ],
+    [
+     "2026-12-19",
+     12.99
     ]
    ],
    "opcoes": [
@@ -1139,6 +1176,20 @@ window.OFERTAS_KOCH = {
      "aprov": 1.0
     },
     {
+     "produto": "Iogurte Natural de Coalhada Vigor 150G",
+     "preco": 3.19,
+     "cheio": 3.79,
+     "porUnidade": 21.2667,
+     "aprov": 1.0
+    },
+    {
+     "produto": "Iogurte Natural Viv Vigor 150G",
+     "preco": 3.19,
+     "cheio": 3.79,
+     "porUnidade": 21.2667,
+     "aprov": 1.0
+    },
+    {
      "produto": "Iogurte Natural Trevisan Integral garrafa com 500G",
      "preco": 10.99,
      "cheio": 10.99,
@@ -1150,13 +1201,6 @@ window.OFERTAS_KOCH = {
      "preco": 7.49,
      "cheio": 7.49,
      "porUnidade": 22.0294,
-     "aprov": 1.0
-    },
-    {
-     "produto": "Iogurte Natural Integral Danone 160G",
-     "preco": 3.69,
-     "cheio": 4.39,
-     "porUnidade": 23.0625,
      "aprov": 1.0
     },
     {
@@ -1181,17 +1225,10 @@ window.OFERTAS_KOCH = {
      "aprov": 1.0
     },
     {
-     "produto": "Iogurte Natural de Coalhada Vigor 150G",
-     "preco": 3.79,
-     "cheio": 3.79,
-     "porUnidade": 25.2667,
-     "aprov": 1.0
-    },
-    {
-     "produto": "Iogurte Natural Viv Vigor 150G",
-     "preco": 3.79,
-     "cheio": 3.79,
-     "porUnidade": 25.2667,
+     "produto": "Iogurte Natural Integral Danone 160G",
+     "preco": 4.39,
+     "cheio": 4.39,
+     "porUnidade": 27.4375,
      "aprov": 1.0
     }
    ]
@@ -1206,8 +1243,8 @@ window.OFERTAS_KOCH = {
    "ref": 4.49,
    "hoje": {
     "produto": "Leite Uht Parmalat Integral 1L",
-    "preco": 4.98,
-    "porUnidade": 4.98,
+    "preco": 4.59,
+    "porUnidade": 4.59,
     "aprov": 1.0
    },
    "menor30": {
@@ -1332,21 +1369,25 @@ window.OFERTAS_KOCH = {
     [
      "2026-12-18",
      4.98
+    ],
+    [
+     "2026-12-19",
+     4.59
     ]
    ],
    "opcoes": [
     {
      "produto": "Leite Uht Parmalat Integral 1L",
-     "preco": 4.98,
+     "preco": 4.59,
      "cheio": 4.98,
-     "porUnidade": 4.98,
+     "porUnidade": 4.59,
      "aprov": 1.0
     },
     {
      "produto": "Leite Uht Tirol Integral 1L",
-     "preco": 4.98,
+     "preco": 4.69,
      "cheio": 4.98,
-     "porUnidade": 4.98,
+     "porUnidade": 4.69,
      "aprov": 1.0
     },
     {
@@ -1381,9 +1422,9 @@ window.OFERTAS_KOCH = {
    "aprovRef": 1.0,
    "ref": 49.9667,
    "hoje": {
-    "produto": "Queijo Mussarela Lasaroli Fatiado 300G",
-    "preco": 12.99,
-    "porUnidade": 43.3,
+    "produto": "Queijo Mussarela Veneccia Fatiado 300G",
+    "preco": 13.99,
+    "porUnidade": 46.6333,
     "aprov": 1.0
    },
    "menor30": {
@@ -1508,16 +1549,13 @@ window.OFERTAS_KOCH = {
     [
      "2026-12-18",
      43.3
+    ],
+    [
+     "2026-12-19",
+     46.6333
     ]
    ],
    "opcoes": [
-    {
-     "produto": "Queijo Mussarela Lasaroli Fatiado 300G",
-     "preco": 12.99,
-     "cheio": 15.99,
-     "porUnidade": 43.3,
-     "aprov": 1.0
-    },
     {
      "produto": "Queijo Mussarela Veneccia Fatiado 300G",
      "preco": 13.99,
@@ -1533,17 +1571,24 @@ window.OFERTAS_KOCH = {
      "aprov": 1.0
     },
     {
-     "produto": "Queijo Mussarela Fatiado Tirol 300g",
-     "preco": 14.99,
-     "cheio": 16.39,
-     "porUnidade": 49.9667,
-     "aprov": 1.0
-    },
-    {
      "produto": "Queijo Mussarela Fatiado El Maestro 280G",
      "preco": 14.49,
      "cheio": 14.49,
      "porUnidade": 51.75,
+     "aprov": 1.0
+    },
+    {
+     "produto": "Queijo Mussarela Fatiado Tirol 300g",
+     "preco": 15.99,
+     "cheio": 15.99,
+     "porUnidade": 53.3,
+     "aprov": 1.0
+    },
+    {
+     "produto": "Queijo Mussarela Lasaroli Fatiado 300G",
+     "preco": 15.99,
+     "cheio": 15.99,
+     "porUnidade": 53.3,
      "aprov": 1.0
     },
     {
@@ -1733,6 +1778,10 @@ window.OFERTAS_KOCH = {
     [
      "2026-12-18",
      31.98
+    ],
+    [
+     "2026-12-19",
+     31.98
     ]
    ],
    "opcoes": [
@@ -1755,20 +1804,6 @@ window.OFERTAS_KOCH = {
      "preco": 6.99,
      "cheio": 9.49,
      "porUnidade": 34.95,
-     "aprov": 1.0
-    },
-    {
-     "produto": "Requeijão Cremoso Lac Lelo Light Unidade 180G",
-     "preco": 6.99,
-     "cheio": 7.49,
-     "porUnidade": 38.8333,
-     "aprov": 1.0
-    },
-    {
-     "produto": "Requeijão Cremoso Lac Lelo Tradicional Copo 180G",
-     "preco": 6.99,
-     "cheio": 7.49,
-     "porUnidade": 38.8333,
      "aprov": 1.0
     },
     {
@@ -1818,6 +1853,20 @@ window.OFERTAS_KOCH = {
      "preco": 15.99,
      "cheio": 16.99,
      "porUnidade": 39.975,
+     "aprov": 1.0
+    },
+    {
+     "produto": "Requeijão Cremoso Lac Lelo Light Unidade 180G",
+     "preco": 7.49,
+     "cheio": 7.49,
+     "porUnidade": 41.6111,
+     "aprov": 1.0
+    },
+    {
+     "produto": "Requeijão Cremoso Lac Lelo Tradicional Copo 180G",
+     "preco": 7.49,
+     "cheio": 7.49,
+     "porUnidade": 41.6111,
      "aprov": 1.0
     },
     {
@@ -1871,6 +1920,13 @@ window.OFERTAS_KOCH = {
     },
     {
      "produto": "Requeijão Cremoso Tirol com Queijo Bisnaga 400G",
+     "preco": 19.99,
+     "cheio": 19.99,
+     "porUnidade": 49.975,
+     "aprov": 1.0
+    },
+    {
+     "produto": "Requeijão Cremoso Batavo Pense Zero Sem Lactose 400g",
      "preco": 19.99,
      "cheio": 19.99,
      "porUnidade": 49.975,
@@ -2070,6 +2126,10 @@ window.OFERTAS_KOCH = {
     [
      "2026-12-18",
      15.9778
+    ],
+    [
+     "2026-12-19",
+     15.9778
     ]
    ],
    "opcoes": [
@@ -2123,13 +2183,6 @@ window.OFERTAS_KOCH = {
      "aprov": 1.0
     },
     {
-     "produto": "Pão de Forma Schirmann 350G",
-     "preco": 6.69,
-     "cheio": 6.69,
-     "porUnidade": 19.1143,
-     "aprov": 1.0
-    },
-    {
      "produto": "Pão de Forma Integral Tradicional Wickbold 450G",
      "preco": 9.59,
      "cheio": 9.59,
@@ -2151,6 +2204,13 @@ window.OFERTAS_KOCH = {
      "aprov": 1.0
     },
     {
+     "produto": "Pão de Forma Blupão Caseirinho 300G",
+     "preco": 7.49,
+     "cheio": 7.49,
+     "porUnidade": 24.9667,
+     "aprov": 1.0
+    },
+    {
      "produto": "Pão de Forma Pullman Integral 500G",
      "preco": 12.99,
      "cheio": 12.99,
@@ -2169,6 +2229,13 @@ window.OFERTAS_KOCH = {
      "preco": 13.49,
      "cheio": 13.49,
      "porUnidade": 26.98,
+     "aprov": 1.0
+    },
+    {
+     "produto": "Pão de Forma Papa  Sovadão 300G",
+     "preco": 8.19,
+     "cheio": 8.19,
+     "porUnidade": 27.3,
      "aprov": 1.0
     },
     {
@@ -2330,8 +2397,8 @@ window.OFERTAS_KOCH = {
    "ref": 5.79,
    "hoje": {
     "produto": "Batata Doce Kg",
-    "preco": 4.99,
-    "porUnidade": 4.99,
+    "preco": 3.99,
+    "porUnidade": 3.99,
     "aprov": 1.0
    },
    "menor30": {
@@ -2456,14 +2523,18 @@ window.OFERTAS_KOCH = {
     [
      "2026-12-18",
      4.99
+    ],
+    [
+     "2026-12-19",
+     3.99
     ]
    ],
    "opcoes": [
     {
      "produto": "Batata Doce Kg",
-     "preco": 4.99,
+     "preco": 3.99,
      "cheio": 4.99,
-     "porUnidade": 4.99,
+     "porUnidade": 3.99,
      "aprov": 1.0
     },
     {
@@ -2610,6 +2681,10 @@ window.OFERTAS_KOCH = {
     ],
     [
      "2026-12-18",
+     5.99
+    ],
+    [
+     "2026-12-19",
      5.99
     ]
    ],
@@ -2773,6 +2848,10 @@ window.OFERTAS_KOCH = {
     [
      "2026-12-18",
      4.99
+    ],
+    [
+     "2026-12-19",
+     4.99
     ]
    ],
    "opcoes": [
@@ -2920,6 +2999,10 @@ window.OFERTAS_KOCH = {
     ],
     [
      "2026-12-18",
+     7.99
+    ],
+    [
+     "2026-12-19",
      7.99
     ]
    ],
@@ -3082,6 +3165,10 @@ window.OFERTAS_KOCH = {
     ],
     [
      "2026-12-18",
+     4.99
+    ],
+    [
+     "2026-12-19",
      4.99
     ]
    ],
@@ -3252,6 +3339,10 @@ window.OFERTAS_KOCH = {
     [
      "2026-12-18",
      35.2824
+    ],
+    [
+     "2026-12-19",
+     35.2824
     ]
    ],
    "opcoes": [
@@ -3263,21 +3354,21 @@ window.OFERTAS_KOCH = {
      "aprov": 0.85
     },
     {
-     "produto": "Alho Alhofree Pacote 200G",
-     "preco": 11.99,
-     "cheio": 11.99,
-     "porUnidade": 59.95,
-     "aprov": 1.0
-    },
-    {
      "produto": "Alho Planalto 200G",
-     "preco": 11.99,
+     "preco": 9.99,
      "cheio": 11.99,
-     "porUnidade": 59.95,
+     "porUnidade": 49.95,
      "aprov": 1.0
     },
     {
      "produto": "Alho Santa Cucina 200G",
+     "preco": 9.99,
+     "cheio": 11.99,
+     "porUnidade": 49.95,
+     "aprov": 1.0
+    },
+    {
+     "produto": "Alho Alhofree Pacote 200G",
      "preco": 11.99,
      "cheio": 11.99,
      "porUnidade": 59.95,
@@ -3310,7 +3401,7 @@ window.OFERTAS_KOCH = {
     "produto": "Extrato de Tomate Bonare 300G",
     "preco": 3.19,
     "porUnidade": 10.6333,
-    "dia": "2026-12-18"
+    "dia": "2026-12-19"
    },
    "hist": [
     [
@@ -3428,6 +3519,10 @@ window.OFERTAS_KOCH = {
     [
      "2026-12-18",
      10.6333
+    ],
+    [
+     "2026-12-19",
+     10.6333
     ]
    ],
    "opcoes": [
@@ -3457,13 +3552,6 @@ window.OFERTAS_KOCH = {
      "preco": 12.89,
      "cheio": 12.89,
      "porUnidade": 24.0935,
-     "aprov": 1.0
-    },
-    {
-     "produto": "Extrato de Tomate Elefante 300G Embalagem Econômica",
-     "preco": 7.89,
-     "cheio": 7.89,
-     "porUnidade": 26.3,
      "aprov": 1.0
     },
     {
@@ -3500,7 +3588,7 @@ window.OFERTAS_KOCH = {
     "produto": "Tomate Kg",
     "preco": 18.99,
     "porUnidade": 18.99,
-    "dia": "2026-12-18"
+    "dia": "2026-12-19"
    },
    "hist": [
     [
@@ -3617,6 +3705,10 @@ window.OFERTAS_KOCH = {
     ],
     [
      "2026-12-18",
+     18.99
+    ],
+    [
+     "2026-12-19",
      18.99
     ]
    ],
@@ -3682,6 +3774,13 @@ window.OFERTAS_KOCH = {
      "preco": 6.99,
      "cheio": 6.99,
      "porUnidade": 38.8333,
+     "aprov": 1.0
+    },
+    {
+     "produto": "Tomate Salada Org 500G",
+     "preco": 19.99,
+     "cheio": 19.99,
+     "porUnidade": 39.98,
      "aprov": 1.0
     },
     {
@@ -3842,6 +3941,10 @@ window.OFERTAS_KOCH = {
     ],
     [
      "2026-12-18",
+     5.29
+    ],
+    [
+     "2026-12-19",
      5.29
     ]
    ],
@@ -4033,6 +4136,10 @@ window.OFERTAS_KOCH = {
     [
      "2026-12-18",
      8.99
+    ],
+    [
+     "2026-12-19",
+     8.99
     ]
    ],
    "opcoes": [
@@ -4187,6 +4294,10 @@ window.OFERTAS_KOCH = {
     ],
     [
      "2026-12-18",
+     6.99
+    ],
+    [
+     "2026-12-19",
      6.99
     ]
    ],
@@ -4343,6 +4454,10 @@ window.OFERTAS_KOCH = {
     [
      "2026-12-18",
      7.99
+    ],
+    [
+     "2026-12-19",
+     7.99
     ]
    ],
    "opcoes": [
@@ -4372,8 +4487,8 @@ window.OFERTAS_KOCH = {
    "ref": null,
    "hoje": {
     "produto": "Repolho Verde Unidade",
-    "preco": 4.79,
-    "porUnidade": 4.79,
+    "preco": 3.99,
+    "porUnidade": 3.99,
     "aprov": 1.0
    },
    "menor30": {
@@ -4498,14 +4613,18 @@ window.OFERTAS_KOCH = {
     [
      "2026-12-18",
      4.79
+    ],
+    [
+     "2026-12-19",
+     3.99
     ]
    ],
    "opcoes": [
     {
      "produto": "Repolho Verde Unidade",
-     "preco": 4.79,
+     "preco": 3.99,
      "cheio": 4.79,
-     "porUnidade": 4.79,
+     "porUnidade": 3.99,
      "aprov": 1.0
     },
     {
@@ -4659,6 +4778,10 @@ window.OFERTAS_KOCH = {
     ],
     [
      "2026-12-18",
+     29.3529
+    ],
+    [
+     "2026-12-19",
      29.3529
     ]
    ],
@@ -4927,6 +5050,10 @@ window.OFERTAS_KOCH = {
     [
      "2026-12-18",
      8.8778
+    ],
+    [
+     "2026-12-19",
+     8.8778
     ]
    ],
    "opcoes": [
@@ -4971,7 +5098,7 @@ window.OFERTAS_KOCH = {
     "produto": "Café Nescafé Dolce Gusto Kopenhagen com 10 unidades",
     "preco": 16.99,
     "porUnidade": 16.99,
-    "dia": "2026-12-18"
+    "dia": "2026-12-19"
    },
    "hist": [
     [
@@ -5089,6 +5216,10 @@ window.OFERTAS_KOCH = {
     [
      "2026-12-18",
      16.99
+    ],
+    [
+     "2026-12-19",
+     16.99
     ]
    ],
    "opcoes": [
@@ -5100,23 +5231,23 @@ window.OFERTAS_KOCH = {
      "aprov": 1.0
     },
     {
-     "produto": "Café Bom Jesus Tradicional 500G",
-     "preco": 20.99,
-     "cheio": 23.99,
-     "porUnidade": 41.98,
-     "aprov": 1.0
-    },
-    {
      "produto": "Café Caboclo Tradicional 500G",
-     "preco": 20.99,
+     "preco": 19.89,
      "cheio": 26.99,
-     "porUnidade": 41.98,
+     "porUnidade": 39.78,
      "aprov": 1.0
     },
     {
      "produto": "Café Caboclo Extra Forte 500G",
-     "preco": 20.99,
+     "preco": 19.89,
      "cheio": 26.99,
+     "porUnidade": 39.78,
+     "aprov": 1.0
+    },
+    {
+     "produto": "Café Bom Jesus Tradicional 500G",
+     "preco": 20.99,
+     "cheio": 23.99,
      "porUnidade": 41.98,
      "aprov": 1.0
     },
@@ -5129,72 +5260,72 @@ window.OFERTAS_KOCH = {
     },
     {
      "produto": "Café 3 Corações Extraforte a Vácuo 500G",
-     "preco": 22.99,
+     "preco": 21.99,
      "cheio": 26.99,
-     "porUnidade": 45.98,
+     "porUnidade": 43.98,
      "aprov": 1.0
     },
     {
      "produto": "Café 3 Corações Tradicional Vácuo 500G",
-     "preco": 22.99,
+     "preco": 21.99,
      "cheio": 26.99,
-     "porUnidade": 45.98,
+     "porUnidade": 43.98,
      "aprov": 1.0
     },
     {
      "produto": "Café Clássico Torrado Damasco 500G",
-     "preco": 23.99,
+     "preco": 21.99,
      "cheio": 28.99,
-     "porUnidade": 47.98,
+     "porUnidade": 43.98,
      "aprov": 1.0
     },
     {
      "produto": "Café Damasco Intenso Pacote 500G",
-     "preco": 23.99,
+     "preco": 21.99,
      "cheio": 28.99,
-     "porUnidade": 47.98,
+     "porUnidade": 43.98,
      "aprov": 1.0
     },
     {
      "produto": "Café em Pó Damasco Extra Forte a Vácuo 500G",
-     "preco": 23.99,
+     "preco": 21.99,
      "cheio": 28.99,
-     "porUnidade": 47.98,
+     "porUnidade": 43.98,
      "aprov": 1.0
     },
     {
      "produto": "Café Pilão Extra Forte Pacote 500G",
-     "preco": 23.99,
+     "preco": 21.99,
      "cheio": 28.99,
-     "porUnidade": 47.98,
+     "porUnidade": 43.98,
      "aprov": 1.0
     },
     {
      "produto": "Café Pilão Intenso Pacote 500G",
-     "preco": 23.99,
+     "preco": 21.99,
      "cheio": 28.99,
-     "porUnidade": 47.98,
+     "porUnidade": 43.98,
      "aprov": 1.0
     },
     {
      "produto": "Café Pilão Tradicional Pacote 500G",
-     "preco": 23.99,
+     "preco": 21.99,
      "cheio": 28.99,
-     "porUnidade": 47.98,
+     "porUnidade": 43.98,
      "aprov": 1.0
     },
     {
      "produto": "Café Melitta Extra Forte Caixa 500G",
-     "preco": 24.99,
+     "preco": 23.99,
      "cheio": 29.99,
-     "porUnidade": 49.98,
+     "porUnidade": 47.98,
      "aprov": 1.0
     },
     {
      "produto": "Café Tradicional Vácuo Melitta 500G",
-     "preco": 24.99,
+     "preco": 23.99,
      "cheio": 29.99,
-     "porUnidade": 49.98,
+     "porUnidade": 47.98,
      "aprov": 1.0
     },
     {
@@ -5209,6 +5340,13 @@ window.OFERTAS_KOCH = {
      "preco": 18.69,
      "cheio": 21.99,
      "porUnidade": 74.76,
+     "aprov": 1.0
+    },
+    {
+     "produto": "Café Melitta Especial 500G",
+     "preco": 37.99,
+     "cheio": 41.99,
+     "porUnidade": 75.98,
      "aprov": 1.0
     },
     {
@@ -5273,15 +5411,15 @@ window.OFERTAS_KOCH = {
  "extras": {
   "Abacaxi pérola, unidade": {
    "produto": "Abacaxi Pérola Unidade",
-   "preco": 10.99,
-   "cheio": 10.99,
-   "equiv": 10.99,
+   "preco": 10.49,
+   "cheio": 10.49,
+   "equiv": 10.49,
    "opcoes": [
     {
      "produto": "Abacaxi Pérola Unidade",
-     "preco": 10.99,
-     "cheio": 10.99,
-     "equiv": 10.99
+     "preco": 10.49,
+     "cheio": 10.49,
+     "equiv": 10.49
     },
     {
      "produto": "Abacaxi Triângulo Mineiro Rodelas 400g",
@@ -5650,6 +5788,12 @@ window.OFERTAS_KOCH = {
      "equiv": 17.93
     },
     {
+     "produto": "Desodorante Creme Sérum Dove Pele Sensível 50g",
+     "preco": 19.99,
+     "cheio": 19.99,
+     "equiv": 19.99
+    },
+    {
      "produto": "Desodorante Dove Creme Sérum Previne Escurecimento 50g",
      "preco": 19.99,
      "cheio": 19.99,
@@ -5714,30 +5858,30 @@ window.OFERTAS_KOCH = {
      "equiv": 1.99
     },
     {
-     "produto": "Detergente Líquido Ypê Titanium 500Ml",
+     "produto": "Detergente Líquido Ypê Platinum 500Ml",
      "preco": 3.59,
      "cheio": 3.59,
      "equiv": 3.59
     },
     {
-     "produto": "Detergente Ypê Clear Desconto de 10 com 6 unidades 500Ml",
-     "preco": 14.99,
-     "cheio": 16.49,
-     "equiv": 14.99
+     "produto": "Detergente Líquido Ypê Titanium 500Ml",
+     "preco": 3.59,
+     "cheio": 3.59,
+     "equiv": 3.59
     }
    ]
   },
   "Esponja Condor multiuso, 4 un": {
    "produto": "Esponja Scotch-Brite Dupla Face Verde Multiuso Leve 4 Pague 3",
-   "preco": 9.99,
-   "cheio": 9.99,
-   "equiv": 9.99,
+   "preco": 11.49,
+   "cheio": 11.49,
+   "equiv": 11.49,
    "opcoes": [
     {
      "produto": "Esponja Scotch-Brite Dupla Face Verde Multiuso Leve 4 Pague 3",
-     "preco": 9.99,
-     "cheio": 9.99,
-     "equiv": 9.99
+     "preco": 11.49,
+     "cheio": 11.49,
+     "equiv": 11.49
     },
     {
      "produto": "Esponja Ypê Multiuso 1 Unidade",
@@ -5864,15 +6008,27 @@ window.OFERTAS_KOCH = {
      "preco": 33.49,
      "cheio": 33.49,
      "equiv": 33.49
+    },
+    {
+     "produto": "Kit ShampooCondicionador Tresemme Preço Especial Hidratação Profunda Kit com 525Ml",
+     "preco": 33.49,
+     "cheio": 33.49,
+     "equiv": 33.49
     }
    ]
   },
   "Lava-roupas Girando Sol, 3L": {
-   "produto": "Lava Roupa Líquido Glicerina Girando Sol 3L",
+   "produto": "Lava Roupa Girando Sol Hipoalergênico Frasco 3L",
    "preco": 24.99,
    "cheio": 35.99,
    "equiv": 24.99,
    "opcoes": [
+    {
+     "produto": "Lava Roupa Girando Sol Hipoalergênico Frasco 3L",
+     "preco": 24.99,
+     "cheio": 35.99,
+     "equiv": 24.99
+    },
     {
      "produto": "Lava Roupa Líquido Glicerina Girando Sol 3L",
      "preco": 24.99,
@@ -5899,12 +6055,6 @@ window.OFERTAS_KOCH = {
     },
     {
      "produto": "Lava-roupas Líquido Brilhante Perfume e Cuidado Extraordinário Galão 3l",
-     "preco": 24.99,
-     "cheio": 33.99,
-     "equiv": 24.99
-    },
-    {
-     "produto": "Lava Roupas Líquido Aquafast Ternura 3L",
      "preco": 24.99,
      "cheio": 33.99,
      "equiv": 24.99
@@ -5958,12 +6108,6 @@ window.OFERTAS_KOCH = {
      "equiv": 38.63
     },
     {
-     "produto": "Lava Roupas Líquido Omo Lavagem Perfeita 1,8l",
-     "preco": 24.99,
-     "cheio": 28.99,
-     "equiv": 41.65
-    },
-    {
      "produto": "Lava Roupas Líquido Omo Lavagem Perfeita 3l",
      "preco": 44.99,
      "cheio": 44.99,
@@ -5994,12 +6138,6 @@ window.OFERTAS_KOCH = {
      "equiv": 46.63
     },
     {
-     "produto": "Lava Roupas Líquido Tixan Ypê Express Combate Mau Odor 1L",
-     "preco": 15.99,
-     "cheio": 15.99,
-     "equiv": 47.97
-    },
-    {
      "produto": "Lava Roupas Líquido Aquafast Fresh Clean 1l",
      "preco": 15.99,
      "cheio": 15.99,
@@ -6010,6 +6148,12 @@ window.OFERTAS_KOCH = {
      "preco": 15.99,
      "cheio": 15.99,
      "equiv": 47.97
+    },
+    {
+     "produto": "Lava Roupas Líquido Omo Lavagem Perfeita 1,8l",
+     "preco": 28.99,
+     "cheio": 28.99,
+     "equiv": 48.32
     },
     {
      "produto": "Lava Roupas Líquido Omo Lavagem Perfeita Sachê 900Ml Refil Econômico",
@@ -6104,17 +6248,11 @@ window.OFERTAS_KOCH = {
    ]
   },
   "Macarrão instantâneo Nissin galinha caipira, 80g": {
-   "produto": "Macarrão Instantâneo Nissin Galinha Caipira 85g",
+   "produto": "Macarrao Instantaneo Nissin Galinha Caipira Picante Pacote com  85G",
    "preco": 3.29,
    "cheio": 3.29,
    "equiv": 3.1,
    "opcoes": [
-    {
-     "produto": "Macarrão Instantâneo Nissin Galinha Caipira 85g",
-     "preco": 3.29,
-     "cheio": 3.29,
-     "equiv": 3.1
-    },
     {
      "produto": "Macarrao Instantaneo Nissin Galinha Caipira Picante Pacote com  85G",
      "preco": 3.29,
@@ -6208,11 +6346,17 @@ window.OFERTAS_KOCH = {
    ]
   },
   "Milho verde Predilecta, lata 170g": {
-   "produto": "Milho Verde Quero Lata 170G",
-   "preco": 3.79,
-   "cheio": 3.79,
-   "equiv": 3.79,
+   "produto": "Milho Verde Bonare Lata 170G",
+   "preco": 2.99,
+   "cheio": 2.99,
+   "equiv": 2.99,
    "opcoes": [
+    {
+     "produto": "Milho Verde Bonare Lata 170G",
+     "preco": 2.99,
+     "cheio": 2.99,
+     "equiv": 2.99
+    },
     {
      "produto": "Milho Verde Quero Lata 170G",
      "preco": 3.79,
@@ -6224,14 +6368,20 @@ window.OFERTAS_KOCH = {
   "Papel higiênico Duetto 20m, 18 rolos": {
    "produto": "Papel Higiênico Leve 12 Pague 11 30M Folha Dupla Neve",
    "preco": 15.49,
-   "cheio": 28.49,
+   "cheio": 26.49,
    "equiv": 15.49,
    "opcoes": [
     {
      "produto": "Papel Higiênico Leve 12 Pague 11 30M Folha Dupla Neve",
      "preco": 15.49,
-     "cheio": 28.49,
+     "cheio": 26.49,
      "equiv": 15.49
+    },
+    {
+     "produto": "Papel Higiênico Duetto Folha Dupla 30m Leve 24 Pague 22",
+     "preco": 34.99,
+     "cheio": 34.99,
+     "equiv": 17.5
     },
     {
      "produto": "Papel Higiênico Duetto Folha Dupla 30m com 12 Rolos",
@@ -6276,6 +6426,12 @@ window.OFERTAS_KOCH = {
      "equiv": 22.99
     },
     {
+     "produto": "Papel Higiênico Folha Dupla Duetto Velvet 30M Pacote com 4 Rolos",
+     "preco": 7.99,
+     "cheio": 7.99,
+     "equiv": 23.97
+    },
+    {
      "produto": "Papel Higiênico Cameratta Folha Dupla 30m com 16 Rolos",
      "preco": 31.99,
      "cheio": 31.99,
@@ -6283,9 +6439,9 @@ window.OFERTAS_KOCH = {
     },
     {
      "produto": "Papel Higiênico Neve Folha Dupla 30m Leve 16 Pague 15",
-     "preco": 37.99,
-     "cheio": 37.99,
-     "equiv": 28.49
+     "preco": 35.49,
+     "cheio": 35.49,
+     "equiv": 26.62
     },
     {
      "produto": "Papel Higiênico com 18 Rolos 20M Folha Dupla Neve",
@@ -6297,21 +6453,27 @@ window.OFERTAS_KOCH = {
   },
   "Pepino Zilse burger fatiado, 330g": {
    "produto": "Pepino em Conserva Nutriouro 300G",
-   "preco": 7.99,
+   "preco": 10.49,
    "cheio": 10.49,
-   "equiv": 8.79,
+   "equiv": 11.54,
    "opcoes": [
     {
      "produto": "Pepino em Conserva Nutriouro 300G",
-     "preco": 7.99,
+     "preco": 10.49,
      "cheio": 10.49,
-     "equiv": 8.79
+     "equiv": 11.54
     },
     {
      "produto": "Pepino Fatiado em Conserva Nutriouro Agridoce 440G",
      "preco": 16.49,
      "cheio": 16.49,
      "equiv": 12.37
+    },
+    {
+     "produto": "Pepino Conserva Juréia 300G",
+     "preco": 12.49,
+     "cheio": 12.49,
+     "equiv": 13.74
     },
     {
      "produto": "Pepino em Conserva Hemmer Rodelas Agridoce 440G",
@@ -6330,6 +6492,12 @@ window.OFERTAS_KOCH = {
      "preco": 19.99,
      "cheio": 19.99,
      "equiv": 21.99
+    },
+    {
+     "produto": "Pepino em Conserva Hemmer Burguer Agridoce 200G",
+     "preco": 13.99,
+     "cheio": 13.99,
+     "equiv": 23.08
     }
    ]
   },
@@ -6519,15 +6687,15 @@ window.OFERTAS_KOCH = {
   },
   "Repolho verde, unidade": {
    "produto": "Repolho Verde Unidade",
-   "preco": 4.79,
+   "preco": 3.99,
    "cheio": 4.79,
-   "equiv": 4.79,
+   "equiv": 3.99,
    "opcoes": [
     {
      "produto": "Repolho Verde Unidade",
-     "preco": 4.79,
+     "preco": 3.99,
      "cheio": 4.79,
-     "equiv": 4.79
+     "equiv": 3.99
     }
    ]
   },
@@ -6660,12 +6828,6 @@ window.OFERTAS_KOCH = {
      "equiv": 2.79
     },
     {
-     "produto": "Sabonete em Barra Leite Nivea 85g",
-     "preco": 2.79,
-     "cheio": 2.79,
-     "equiv": 2.79
-    },
-    {
      "produto": "Sabonete em Barra Orquídeas Nivea 85g",
      "preco": 2.79,
      "cheio": 2.79,
@@ -6691,39 +6853,21 @@ window.OFERTAS_KOCH = {
     },
     {
      "produto": "Sabonete em Barra Francis Luxo Rosa Caixa 90G",
-     "preco": 4.49,
+     "preco": 4.69,
      "cheio": 4.69,
-     "equiv": 4.24
+     "equiv": 4.43
     },
     {
      "produto": "Sabonete em Barra Francis Luxo Vermelho Flor Caixa 90G",
-     "preco": 4.49,
+     "preco": 4.69,
      "cheio": 4.69,
-     "equiv": 4.24
-    },
-    {
-     "produto": "Sabonete Francis Luxo Azul 90G",
-     "preco": 4.49,
-     "cheio": 4.69,
-     "equiv": 4.24
-    },
-    {
-     "produto": "Sabonete Francis Luxo Branco Caixa 90G",
-     "preco": 4.49,
-     "cheio": 4.69,
-     "equiv": 4.24
+     "equiv": 4.43
     },
     {
      "produto": "Sabonete Protex Fresh Barra 85g",
      "preco": 4.49,
      "cheio": 4.49,
      "equiv": 4.49
-    },
-    {
-     "produto": "Sabonete Huggies Suave Caixa 75G",
-     "preco": 3.99,
-     "cheio": 5.99,
-     "equiv": 4.52
     },
     {
      "produto": "Sabonete Banho a Banho Original Blend de Óleos 90g",
@@ -6738,10 +6882,22 @@ window.OFERTAS_KOCH = {
      "equiv": 4.71
     },
     {
+     "produto": "Sabonete em Barra para Bebê Baby Delicate Care Protex 85G",
+     "preco": 4.99,
+     "cheio": 4.99,
+     "equiv": 4.99
+    },
+    {
      "produto": "Sabonete em Barra Dove Pele Sensível 90 g",
      "preco": 5.89,
      "cheio": 5.89,
      "equiv": 5.56
+    },
+    {
+     "produto": "Sabonete Huggies Suave Caixa 75G",
+     "preco": 4.99,
+     "cheio": 5.99,
+     "equiv": 5.66
     },
     {
      "produto": "Sabonete em Barra Baby Dove Hidratação Enriquecida 75gr",
@@ -6791,9 +6947,9 @@ window.OFERTAS_KOCH = {
     },
     {
      "produto": "Lenços Umedecidos Piquitucho C/ 96un",
-     "preco": 7.99,
+     "preco": 8.99,
      "cheio": 8.99,
-     "equiv": 11.65
+     "equiv": 13.11
     },
     {
      "produto": "Lenços Umedecidos Anjinho Leve 120 Pague 100 Unidades",
