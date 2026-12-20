@@ -1,6 +1,6 @@
 // Gerado por get-ofertas.py; não edite à mão.
 window.OFERTAS_KOCH = {
- "atualizado": "19/12/2026 15:59",
+ "atualizado": "20/12/2026 12:05",
  "itens": [
   {
    "item": "Ovos",
@@ -142,6 +142,10 @@ window.OFERTAS_KOCH = {
     [
      "2026-12-19",
      0.533
+    ],
+    [
+     "2026-12-20",
+     0.533
     ]
    ],
    "opcoes": [
@@ -157,6 +161,13 @@ window.OFERTAS_KOCH = {
      "preco": 9.99,
      "cheio": 12.99,
      "porUnidade": 0.555,
+     "aprov": 1.0
+    },
+    {
+     "produto": "Ovos Vermelhos Carminatti com 12 Unidades",
+     "preco": 6.99,
+     "cheio": 8.99,
+     "porUnidade": 0.5825,
      "aprov": 1.0
     },
     {
@@ -356,6 +367,10 @@ window.OFERTAS_KOCH = {
     ],
     [
      "2026-12-19",
+     35.98
+    ],
+    [
+     "2026-12-20",
      35.98
     ]
    ],
@@ -648,6 +663,10 @@ window.OFERTAS_KOCH = {
     ],
     [
      "2026-12-19",
+     13.15
+    ],
+    [
+     "2026-12-20",
      13.15
     ]
    ],
@@ -1029,7 +1048,7 @@ window.OFERTAS_KOCH = {
     "produto": "Iogurte Natural Holandês Embalagem 1L",
     "preco": 12.99,
     "porUnidade": 12.99,
-    "dia": "2026-12-19"
+    "dia": "2026-12-20"
    },
    "hist": [
     [
@@ -1150,6 +1169,10 @@ window.OFERTAS_KOCH = {
     ],
     [
      "2026-12-19",
+     12.99
+    ],
+    [
+     "2026-12-20",
      12.99
     ]
    ],
@@ -1373,6 +1396,10 @@ window.OFERTAS_KOCH = {
     [
      "2026-12-19",
      4.59
+    ],
+    [
+     "2026-12-20",
+     4.59
     ]
    ],
    "opcoes": [
@@ -1552,6 +1579,10 @@ window.OFERTAS_KOCH = {
     ],
     [
      "2026-12-19",
+     46.6333
+    ],
+    [
+     "2026-12-20",
      46.6333
     ]
    ],
@@ -1781,6 +1812,10 @@ window.OFERTAS_KOCH = {
     ],
     [
      "2026-12-19",
+     31.98
+    ],
+    [
+     "2026-12-20",
      31.98
     ]
    ],
@@ -2129,6 +2164,10 @@ window.OFERTAS_KOCH = {
     ],
     [
      "2026-12-19",
+     15.9778
+    ],
+    [
+     "2026-12-20",
      15.9778
     ]
    ],
@@ -2527,6 +2566,10 @@ window.OFERTAS_KOCH = {
     [
      "2026-12-19",
      3.99
+    ],
+    [
+     "2026-12-20",
+     3.99
     ]
    ],
    "opcoes": [
@@ -2685,6 +2728,10 @@ window.OFERTAS_KOCH = {
     ],
     [
      "2026-12-19",
+     5.99
+    ],
+    [
+     "2026-12-20",
      5.99
     ]
    ],
@@ -2852,6 +2899,10 @@ window.OFERTAS_KOCH = {
     [
      "2026-12-19",
      4.99
+    ],
+    [
+     "2026-12-20",
+     4.99
     ]
    ],
    "opcoes": [
@@ -3003,6 +3054,10 @@ window.OFERTAS_KOCH = {
     ],
     [
      "2026-12-19",
+     7.99
+    ],
+    [
+     "2026-12-20",
      7.99
     ]
    ],
@@ -3169,6 +3224,10 @@ window.OFERTAS_KOCH = {
     ],
     [
      "2026-12-19",
+     4.99
+    ],
+    [
+     "2026-12-20",
      4.99
     ]
    ],
@@ -3343,6 +3402,10 @@ window.OFERTAS_KOCH = {
     [
      "2026-12-19",
      35.2824
+    ],
+    [
+     "2026-12-20",
+     35.2824
     ]
    ],
    "opcoes": [
@@ -3401,7 +3464,7 @@ window.OFERTAS_KOCH = {
     "produto": "Extrato de Tomate Bonare 300G",
     "preco": 3.19,
     "porUnidade": 10.6333,
-    "dia": "2026-12-19"
+    "dia": "2026-12-20"
    },
    "hist": [
     [
@@ -3522,6 +3585,10 @@ window.OFERTAS_KOCH = {
     ],
     [
      "2026-12-19",
+     10.6333
+    ],
+    [
+     "2026-12-20",
      10.6333
     ]
    ],
@@ -3588,7 +3655,7 @@ window.OFERTAS_KOCH = {
     "produto": "Tomate Kg",
     "preco": 18.99,
     "porUnidade": 18.99,
-    "dia": "2026-12-19"
+    "dia": "2026-12-20"
    },
    "hist": [
     [
@@ -3709,6 +3776,10 @@ window.OFERTAS_KOCH = {
     ],
     [
      "2026-12-19",
+     18.99
+    ],
+    [
+     "2026-12-20",
      18.99
     ]
    ],
@@ -3787,13 +3858,6 @@ window.OFERTAS_KOCH = {
      "produto": "Tomate Grape Orgânico 180G",
      "preco": 7.99,
      "cheio": 8.99,
-     "porUnidade": 44.3889,
-     "aprov": 1.0
-    },
-    {
-     "produto": "Tomate Red Grape Mallmann 180G",
-     "preco": 7.99,
-     "cheio": 7.99,
      "porUnidade": 44.3889,
      "aprov": 1.0
     },
@@ -3945,6 +4009,10 @@ window.OFERTAS_KOCH = {
     ],
     [
      "2026-12-19",
+     5.29
+    ],
+    [
+     "2026-12-20",
      5.29
     ]
    ],
@@ -4140,6 +4208,10 @@ window.OFERTAS_KOCH = {
     [
      "2026-12-19",
      8.99
+    ],
+    [
+     "2026-12-20",
+     8.99
     ]
    ],
    "opcoes": [
@@ -4298,6 +4370,10 @@ window.OFERTAS_KOCH = {
     ],
     [
      "2026-12-19",
+     6.99
+    ],
+    [
+     "2026-12-20",
      6.99
     ]
    ],
@@ -4458,6 +4534,10 @@ window.OFERTAS_KOCH = {
     [
      "2026-12-19",
      7.99
+    ],
+    [
+     "2026-12-20",
+     7.99
     ]
    ],
    "opcoes": [
@@ -4616,6 +4696,10 @@ window.OFERTAS_KOCH = {
     ],
     [
      "2026-12-19",
+     3.99
+    ],
+    [
+     "2026-12-20",
      3.99
     ]
    ],
@@ -4783,6 +4867,10 @@ window.OFERTAS_KOCH = {
     [
      "2026-12-19",
      29.3529
+    ],
+    [
+     "2026-12-20",
+     29.3529
     ]
    ],
    "opcoes": [
@@ -4854,13 +4942,6 @@ window.OFERTAS_KOCH = {
      "preco": 5.99,
      "cheio": 5.99,
      "porUnidade": 35.2353,
-     "aprov": 1.0
-    },
-    {
-     "produto": "Aveia Integral Nestlé Farelo Caixa 170G",
-     "preco": 7.99,
-     "cheio": 7.99,
-     "porUnidade": 47.0,
      "aprov": 1.0
     },
     {
@@ -5054,6 +5135,10 @@ window.OFERTAS_KOCH = {
     [
      "2026-12-19",
      8.8778
+    ],
+    [
+     "2026-12-20",
+     8.8778
     ]
    ],
    "opcoes": [
@@ -5069,13 +5154,6 @@ window.OFERTAS_KOCH = {
      "preco": 9.49,
      "cheio": 9.49,
      "porUnidade": 9.49,
-     "aprov": 1.0
-    },
-    {
-     "produto": "Tapioca Rocha 1Kg",
-     "preco": 11.99,
-     "cheio": 11.99,
-     "porUnidade": 11.99,
      "aprov": 1.0
     }
    ]
@@ -5098,7 +5176,7 @@ window.OFERTAS_KOCH = {
     "produto": "Café Nescafé Dolce Gusto Kopenhagen com 10 unidades",
     "preco": 16.99,
     "porUnidade": 16.99,
-    "dia": "2026-12-19"
+    "dia": "2026-12-20"
    },
    "hist": [
     [
@@ -5220,6 +5298,10 @@ window.OFERTAS_KOCH = {
     [
      "2026-12-19",
      16.99
+    ],
+    [
+     "2026-12-20",
+     16.99
     ]
    ],
    "opcoes": [
@@ -5336,24 +5418,10 @@ window.OFERTAS_KOCH = {
      "aprov": 1.0
     },
     {
-     "produto": "Café 3 Corações Gourmet Sul de Minas 250G",
-     "preco": 18.69,
-     "cheio": 21.99,
-     "porUnidade": 74.76,
-     "aprov": 1.0
-    },
-    {
      "produto": "Café Melitta Especial 500G",
      "preco": 37.99,
      "cheio": 41.99,
      "porUnidade": 75.98,
-     "aprov": 1.0
-    },
-    {
-     "produto": "Café Torrado e Moído a Vácuo Descafeinado Pilão 250G",
-     "preco": 20.99,
-     "cheio": 20.99,
-     "porUnidade": 83.96,
      "aprov": 1.0
     },
     {
@@ -5582,12 +5650,6 @@ window.OFERTAS_KOCH = {
      "preco": 5.99,
      "cheio": 5.99,
      "equiv": 9.58
-    },
-    {
-     "produto": "Chá Leão Ervas Camomila Caixa 15G",
-     "preco": 9.99,
-     "cheio": 9.99,
-     "equiv": 10.66
     },
     {
      "produto": "Chá Leão Fuze Camomila Cidreira Maracujá Caixa 24G",
@@ -5998,17 +6060,11 @@ window.OFERTAS_KOCH = {
    ]
   },
   "Kit shampoo + condicionador Tresemmé, 525ml": {
-   "produto": "Kit ShampooCondicionador Tresemme Preço Especial Brilho Lamelar Kit com 525Ml",
+   "produto": "Kit ShampooCondicionador Tresemme Preço Especial Hidratação Profunda Kit com 525Ml",
    "preco": 33.49,
    "cheio": 33.49,
    "equiv": 33.49,
    "opcoes": [
-    {
-     "produto": "Kit ShampooCondicionador Tresemme Preço Especial Brilho Lamelar Kit com 525Ml",
-     "preco": 33.49,
-     "cheio": 33.49,
-     "equiv": 33.49
-    },
     {
      "produto": "Kit ShampooCondicionador Tresemme Preço Especial Hidratação Profunda Kit com 525Ml",
      "preco": 33.49,
@@ -6058,12 +6114,6 @@ window.OFERTAS_KOCH = {
      "preco": 24.99,
      "cheio": 33.99,
      "equiv": 24.99
-    },
-    {
-     "produto": "Lava Roupas Líquido Brilhante Limpeza Total 5L",
-     "preco": 45.99,
-     "cheio": 45.99,
-     "equiv": 27.59
     },
     {
      "produto": "Lava Roupas Guimarães Ciclo Rápido Antiodor 1l",
@@ -6186,7 +6236,7 @@ window.OFERTAS_KOCH = {
      "equiv": 55.96
     },
     {
-     "produto": "Sabão Líquido OMO Roupas Finas e Delicadas Original 900 ml",
+     "produto": "Lava Roupas Líquido Omo Roupas Finas e Delicadas Bebê 900Ml",
      "preco": 17.99,
      "cheio": 17.99,
      "equiv": 59.97
@@ -6346,17 +6396,11 @@ window.OFERTAS_KOCH = {
    ]
   },
   "Milho verde Predilecta, lata 170g": {
-   "produto": "Milho Verde Bonare Lata 170G",
-   "preco": 2.99,
-   "cheio": 2.99,
-   "equiv": 2.99,
+   "produto": "Milho Verde Quero Lata 170G",
+   "preco": 3.79,
+   "cheio": 3.79,
+   "equiv": 3.79,
    "opcoes": [
-    {
-     "produto": "Milho Verde Bonare Lata 170G",
-     "preco": 2.99,
-     "cheio": 2.99,
-     "equiv": 2.99
-    },
     {
      "produto": "Milho Verde Quero Lata 170G",
      "preco": 3.79,
@@ -6406,12 +6450,6 @@ window.OFERTAS_KOCH = {
      "preco": 29.99,
      "cheio": 29.99,
      "equiv": 22.49
-    },
-    {
-     "produto": "Papel Higiênico com 18 Rolos 30M Folha Dupla Mili",
-     "preco": 33.99,
-     "cheio": 33.99,
-     "equiv": 22.66
     },
     {
      "produto": "Papel Higiênico Mili Folha Dupla 30m Leve 12 Pague 11",
@@ -6868,18 +6906,6 @@ window.OFERTAS_KOCH = {
      "preco": 4.49,
      "cheio": 4.49,
      "equiv": 4.49
-    },
-    {
-     "produto": "Sabonete Banho a Banho Original Blend de Óleos 90g",
-     "preco": 4.99,
-     "cheio": 5.29,
-     "equiv": 4.71
-    },
-    {
-     "produto": "Sabonete Banho a Banho Amêndoas  Pistache Blend de Óleos 90g",
-     "preco": 4.99,
-     "cheio": 5.29,
-     "equiv": 4.71
     },
     {
      "produto": "Sabonete em Barra para Bebê Baby Delicate Care Protex 85G",
