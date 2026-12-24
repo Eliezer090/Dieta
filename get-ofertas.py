@@ -944,7 +944,11 @@ def login_whatsapp():
         ctx = _abrir_wa(p, visivel=True)  # precisa ver o QR
         page = ctx.pages[0] if ctx.pages else ctx.new_page()
         page.goto("https://web.whatsapp.com/")
-        input("Escaneie o QR, espere as conversas carregarem e aperte Enter aqui... ")
+        print("Escaneie o QR (WhatsApp > Aparelhos conectados). Espero até 5 minutos...", flush=True)
+        # a lista de conversas só aparece depois de logado; não precisa de Enter no terminal
+        page.locator("#pane-side, [role=grid], [aria-label='Lista de conversas'], [aria-label='Chat list']").first.wait_for(timeout=300000)
+        page.wait_for_timeout(15000)  # deixa terminar de sincronizar antes de fechar
+        print("WhatsApp conectado.", flush=True)
         ctx.close()
 
 
