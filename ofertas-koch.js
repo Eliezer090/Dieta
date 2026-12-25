@@ -1,6 +1,6 @@
 // Gerado por get-ofertas.py; não edite à mão.
 window.OFERTAS_KOCH = {
- "atualizado": "24/12/2026 09:02",
+ "atualizado": "25/12/2026 09:02",
  "itens": [
   {
    "item": "Ovos",
@@ -23,10 +23,6 @@ window.OFERTAS_KOCH = {
     "dia": "2026-12-06"
    },
    "hist": [
-    [
-     "2026-11-24",
-     0.633
-    ],
     [
      "2026-11-25",
      0.5663
@@ -146,6 +142,10 @@ window.OFERTAS_KOCH = {
     [
      "2026-12-24",
      0.533
+    ],
+    [
+     "2026-12-25",
+     0.533
     ]
    ],
    "opcoes": [
@@ -171,13 +171,6 @@ window.OFERTAS_KOCH = {
      "aprov": 1.0
     },
     {
-     "produto": "Ovos Vermelhos Caipiras Filippsen com 20 Unidades",
-     "preco": 16.49,
-     "cheio": 17.99,
-     "porUnidade": 0.8245,
-     "aprov": 1.0
-    },
-    {
      "produto": "Ovos Vermelhos Lembeck Colonial com 12 Unidades",
      "preco": 9.99,
      "cheio": 9.99,
@@ -185,10 +178,24 @@ window.OFERTAS_KOCH = {
      "aprov": 1.0
     },
     {
+     "produto": "Ovos Vermelhos Caipiras Filippsen com 20 Unidades",
+     "preco": 16.79,
+     "cheio": 17.99,
+     "porUnidade": 0.8395,
+     "aprov": 1.0
+    },
+    {
      "produto": "Ovos Brancos Caipiras Free Lar com 10 Unidades",
      "preco": 8.99,
      "cheio": 8.99,
      "porUnidade": 0.899,
+     "aprov": 1.0
+    },
+    {
+     "produto": "Ovos Vermelhos Caipiras Free Lar com 10 Unidades",
+     "preco": 10.99,
+     "cheio": 10.99,
+     "porUnidade": 1.099,
      "aprov": 1.0
     },
     {
@@ -242,10 +249,6 @@ window.OFERTAS_KOCH = {
     "dia": "2026-12-18"
    },
    "hist": [
-    [
-     "2026-11-24",
-     33.98
-    ],
     [
      "2026-11-25",
      33.98
@@ -364,6 +367,10 @@ window.OFERTAS_KOCH = {
     ],
     [
      "2026-12-24",
+     35.98
+    ],
+    [
+     "2026-12-25",
      35.98
     ]
    ],
@@ -532,10 +539,6 @@ window.OFERTAS_KOCH = {
    },
    "hist": [
     [
-     "2026-11-24",
-     15.65
-    ],
-    [
      "2026-11-25",
      12.65
     ],
@@ -653,6 +656,10 @@ window.OFERTAS_KOCH = {
     ],
     [
      "2026-12-24",
+     13.15
+    ],
+    [
+     "2026-12-25",
      13.15
     ]
    ],
@@ -1020,13 +1027,9 @@ window.OFERTAS_KOCH = {
     "produto": "Iogurte Natural Holandês Embalagem 1L",
     "preco": 12.99,
     "porUnidade": 12.99,
-    "dia": "2026-12-24"
+    "dia": "2026-12-25"
    },
    "hist": [
-    [
-     "2026-11-24",
-     12.99
-    ],
     [
      "2026-11-25",
      12.99
@@ -1146,6 +1149,10 @@ window.OFERTAS_KOCH = {
     [
      "2026-12-24",
      12.99
+    ],
+    [
+     "2026-12-25",
+     12.99
     ]
    ],
    "opcoes": [
@@ -1256,10 +1263,6 @@ window.OFERTAS_KOCH = {
     "dia": "2026-12-08"
    },
    "hist": [
-    [
-     "2026-11-24",
-     4.39
-    ],
     [
      "2026-11-25",
      4.39
@@ -1379,6 +1382,10 @@ window.OFERTAS_KOCH = {
     [
      "2026-12-24",
      4.59
+    ],
+    [
+     "2026-12-25",
+     4.59
     ]
    ],
    "opcoes": [
@@ -1447,10 +1454,6 @@ window.OFERTAS_KOCH = {
     "dia": "2026-12-06"
    },
    "hist": [
-    [
-     "2026-11-24",
-     44.9667
-    ],
     [
      "2026-11-25",
      44.9667
@@ -1570,6 +1573,10 @@ window.OFERTAS_KOCH = {
     [
      "2026-12-24",
      43.3
+    ],
+    [
+     "2026-12-25",
+     43.3
     ]
    ],
    "opcoes": [
@@ -1680,10 +1687,6 @@ window.OFERTAS_KOCH = {
     "dia": "2026-11-29"
    },
    "hist": [
-    [
-     "2026-11-24",
-     31.98
-    ],
     [
      "2026-11-25",
      20.98
@@ -1802,6 +1805,10 @@ window.OFERTAS_KOCH = {
     ],
     [
      "2026-12-24",
+     27.98
+    ],
+    [
+     "2026-12-25",
      27.98
     ]
    ],
@@ -2026,10 +2033,6 @@ window.OFERTAS_KOCH = {
    },
    "hist": [
     [
-     "2026-11-24",
-     15.3111
-    ],
-    [
      "2026-11-25",
      15.3111
     ],
@@ -2147,6 +2150,10 @@ window.OFERTAS_KOCH = {
     ],
     [
      "2026-12-24",
+     15.9778
+    ],
+    [
+     "2026-12-25",
      15.9778
     ]
    ],
@@ -2422,8 +2429,8 @@ window.OFERTAS_KOCH = {
    "ref": 5.79,
    "hoje": {
     "produto": "Batata Doce Kg",
-    "preco": 3.79,
-    "porUnidade": 3.79,
+    "preco": 3.99,
+    "porUnidade": 3.99,
     "aprov": 1.0
    },
    "menor30": {
@@ -2433,10 +2440,6 @@ window.OFERTAS_KOCH = {
     "dia": "2026-12-24"
    },
    "hist": [
-    [
-     "2026-11-24",
-     5.49
-    ],
     [
      "2026-11-25",
      3.79
@@ -2556,14 +2559,18 @@ window.OFERTAS_KOCH = {
     [
      "2026-12-24",
      3.79
+    ],
+    [
+     "2026-12-25",
+     3.99
     ]
    ],
    "opcoes": [
     {
      "produto": "Batata Doce Kg",
-     "preco": 3.79,
+     "preco": 3.99,
      "cheio": 4.99,
-     "porUnidade": 3.79,
+     "porUnidade": 3.99,
      "aprov": 1.0
     },
     {
@@ -2596,10 +2603,6 @@ window.OFERTAS_KOCH = {
     "dia": "2026-11-26"
    },
    "hist": [
-    [
-     "2026-11-24",
-     5.99
-    ],
     [
      "2026-11-25",
      5.49
@@ -2718,6 +2721,10 @@ window.OFERTAS_KOCH = {
     ],
     [
      "2026-12-24",
+     5.99
+    ],
+    [
+     "2026-12-25",
      5.99
     ]
    ],
@@ -2767,10 +2774,6 @@ window.OFERTAS_KOCH = {
    },
    "hist": [
     [
-     "2026-11-24",
-     4.99
-    ],
-    [
      "2026-11-25",
      2.99
     ],
@@ -2889,6 +2892,10 @@ window.OFERTAS_KOCH = {
     [
      "2026-12-24",
      3.79
+    ],
+    [
+     "2026-12-25",
+     3.79
     ]
    ],
    "opcoes": [
@@ -2922,10 +2929,6 @@ window.OFERTAS_KOCH = {
     "dia": "2026-11-26"
    },
    "hist": [
-    [
-     "2026-11-24",
-     7.99
-    ],
     [
      "2026-11-25",
      5.99
@@ -3045,6 +3048,10 @@ window.OFERTAS_KOCH = {
     [
      "2026-12-24",
      7.99
+    ],
+    [
+     "2026-12-25",
+     7.99
     ]
    ],
    "opcoes": [
@@ -3092,10 +3099,6 @@ window.OFERTAS_KOCH = {
     "dia": "2026-11-26"
    },
    "hist": [
-    [
-     "2026-11-24",
-     4.99
-    ],
     [
      "2026-11-25",
      2.49
@@ -3214,6 +3217,10 @@ window.OFERTAS_KOCH = {
     ],
     [
      "2026-12-24",
+     4.99
+    ],
+    [
+     "2026-12-25",
      4.99
     ]
    ],
@@ -3263,10 +3270,6 @@ window.OFERTAS_KOCH = {
    },
    "hist": [
     [
-     "2026-11-24",
-     31.7529
-    ],
-    [
      "2026-11-25",
      29.4
     ],
@@ -3384,6 +3387,10 @@ window.OFERTAS_KOCH = {
     ],
     [
      "2026-12-24",
+     35.2824
+    ],
+    [
+     "2026-12-25",
      35.2824
     ]
    ],
@@ -3443,13 +3450,9 @@ window.OFERTAS_KOCH = {
     "produto": "Extrato de Tomate Bonare 300G",
     "preco": 3.19,
     "porUnidade": 10.6333,
-    "dia": "2026-12-24"
+    "dia": "2026-12-25"
    },
    "hist": [
-    [
-     "2026-11-24",
-     18.9667
-    ],
     [
      "2026-11-25",
      10.6333
@@ -3568,6 +3571,10 @@ window.OFERTAS_KOCH = {
     ],
     [
      "2026-12-24",
+     10.6333
+    ],
+    [
+     "2026-12-25",
      10.6333
     ]
    ],
@@ -3655,13 +3662,9 @@ window.OFERTAS_KOCH = {
     "produto": "Tomate Kg",
     "preco": 18.99,
     "porUnidade": 18.99,
-    "dia": "2026-12-24"
+    "dia": "2026-12-25"
    },
    "hist": [
-    [
-     "2026-11-24",
-     19.99
-    ],
     [
      "2026-11-25",
      19.99
@@ -3781,6 +3784,10 @@ window.OFERTAS_KOCH = {
     [
      "2026-12-24",
      18.99
+    ],
+    [
+     "2026-12-25",
+     18.99
     ]
    ],
    "opcoes": [
@@ -3810,13 +3817,6 @@ window.OFERTAS_KOCH = {
      "preco": 25.99,
      "cheio": 25.99,
      "porUnidade": 25.99,
-     "aprov": 1.0
-    },
-    {
-     "produto": "Tomate Grape Kg",
-     "preco": 27.99,
-     "cheio": 27.99,
-     "porUnidade": 27.99,
      "aprov": 1.0
     },
     {
@@ -3879,9 +3879,9 @@ window.OFERTAS_KOCH = {
    "aprovRef": 1.0,
    "ref": 4.99,
    "hoje": {
-    "produto": "Banana Branca Kg",
-    "preco": 4.99,
-    "porUnidade": 4.99,
+    "produto": "Banana Caturra Kg",
+    "preco": 5.29,
+    "porUnidade": 5.29,
     "aprov": 1.0
    },
    "menor30": {
@@ -3891,10 +3891,6 @@ window.OFERTAS_KOCH = {
     "dia": "2026-12-17"
    },
    "hist": [
-    [
-     "2026-11-24",
-     5.29
-    ],
     [
      "2026-11-25",
      3.29
@@ -4014,16 +4010,13 @@ window.OFERTAS_KOCH = {
     [
      "2026-12-24",
      4.99
+    ],
+    [
+     "2026-12-25",
+     5.29
     ]
    ],
    "opcoes": [
-    {
-     "produto": "Banana Branca Kg",
-     "preco": 4.99,
-     "cheio": 5.99,
-     "porUnidade": 4.99,
-     "aprov": 1.0
-    },
     {
      "produto": "Banana Caturra Kg",
      "preco": 5.29,
@@ -4043,13 +4036,6 @@ window.OFERTAS_KOCH = {
      "preco": 8.79,
      "cheio": 8.79,
      "porUnidade": 8.79,
-     "aprov": 1.0
-    },
-    {
-     "produto": "Banana Terra Kg",
-     "preco": 10.49,
-     "cheio": 10.49,
-     "porUnidade": 10.49,
      "aprov": 1.0
     },
     {
@@ -4083,10 +4069,6 @@ window.OFERTAS_KOCH = {
    },
    "hist": [
     [
-     "2026-11-24",
-     9.99
-    ],
-    [
      "2026-11-25",
      7.79
     ],
@@ -4205,6 +4187,10 @@ window.OFERTAS_KOCH = {
     [
      "2026-12-24",
      8.99
+    ],
+    [
+     "2026-12-25",
+     8.99
     ]
    ],
    "opcoes": [
@@ -4213,13 +4199,6 @@ window.OFERTAS_KOCH = {
      "preco": 8.99,
      "cheio": 9.99,
      "porUnidade": 8.99,
-     "aprov": 1.0
-    },
-    {
-     "produto": "Mamão Papaia/Hawai kg",
-     "preco": 12.99,
-     "cheio": 12.99,
-     "porUnidade": 12.99,
      "aprov": 1.0
     }
    ]
@@ -4246,10 +4225,6 @@ window.OFERTAS_KOCH = {
    },
    "hist": [
     [
-     "2026-11-24",
-     6.99
-    ],
-    [
      "2026-11-25",
      6.49
     ],
@@ -4368,21 +4343,25 @@ window.OFERTAS_KOCH = {
     [
      "2026-12-24",
      7.99
+    ],
+    [
+     "2026-12-25",
+     7.99
     ]
    ],
    "opcoes": [
     {
      "produto": "Manga Tommy Kg",
      "preco": 7.99,
-     "cheio": 8.79,
+     "cheio": 8.99,
      "porUnidade": 7.99,
      "aprov": 1.0
     },
     {
      "produto": "Manga Palmer Kg",
-     "preco": 7.99,
-     "cheio": 7.99,
-     "porUnidade": 7.99,
+     "preco": 8.99,
+     "cheio": 8.99,
+     "porUnidade": 8.99,
      "aprov": 1.0
     }
    ]
@@ -4409,10 +4388,6 @@ window.OFERTAS_KOCH = {
    },
    "hist": [
     [
-     "2026-11-24",
-     7.99
-    ],
-    [
      "2026-11-25",
      5.99
     ],
@@ -4530,6 +4505,10 @@ window.OFERTAS_KOCH = {
     ],
     [
      "2026-12-24",
+     7.99
+    ],
+    [
+     "2026-12-25",
      7.99
     ]
    ],
@@ -4560,8 +4539,8 @@ window.OFERTAS_KOCH = {
    "ref": null,
    "hoje": {
     "produto": "Repolho Verde Unidade",
-    "preco": 3.49,
-    "porUnidade": 3.49,
+    "preco": 3.79,
+    "porUnidade": 3.79,
     "aprov": 1.0
    },
    "menor30": {
@@ -4571,10 +4550,6 @@ window.OFERTAS_KOCH = {
     "dia": "2026-12-24"
    },
    "hist": [
-    [
-     "2026-11-24",
-     4.79
-    ],
     [
      "2026-11-25",
      4.79
@@ -4694,14 +4669,18 @@ window.OFERTAS_KOCH = {
     [
      "2026-12-24",
      3.49
+    ],
+    [
+     "2026-12-25",
+     3.79
     ]
    ],
    "opcoes": [
     {
      "produto": "Repolho Verde Unidade",
-     "preco": 3.49,
+     "preco": 3.79,
      "cheio": 4.79,
-     "porUnidade": 3.49,
+     "porUnidade": 3.79,
      "aprov": 1.0
     },
     {
@@ -4742,10 +4721,6 @@ window.OFERTAS_KOCH = {
    },
    "hist": [
     [
-     "2026-11-24",
-     21.725
-    ],
-    [
      "2026-11-25",
      14.975
     ],
@@ -4863,6 +4838,10 @@ window.OFERTAS_KOCH = {
     ],
     [
      "2026-12-24",
+     29.7556
+    ],
+    [
+     "2026-12-25",
      29.7556
     ]
    ],
@@ -4967,9 +4946,9 @@ window.OFERTAS_KOCH = {
     },
     {
      "produto": "Farelo de Aveia com Proteína 25G Nestlé 160G",
-     "preco": 18.69,
-     "cheio": 18.69,
-     "porUnidade": 747.6,
+     "preco": 18.49,
+     "cheio": 18.49,
+     "porUnidade": 739.6,
      "aprov": 1.0
     }
    ]
@@ -4992,13 +4971,9 @@ window.OFERTAS_KOCH = {
     "produto": "Tapioca Damazia Goma para Preparo 900g",
     "preco": 7.99,
     "porUnidade": 8.8778,
-    "dia": "2026-12-24"
+    "dia": "2026-12-25"
    },
    "hist": [
-    [
-     "2026-11-24",
-     8.8778
-    ],
     [
      "2026-11-25",
      8.8778
@@ -5118,6 +5093,10 @@ window.OFERTAS_KOCH = {
     [
      "2026-12-24",
      8.8778
+    ],
+    [
+     "2026-12-25",
+     8.8778
     ]
    ],
    "opcoes": [
@@ -5133,6 +5112,20 @@ window.OFERTAS_KOCH = {
      "preco": 9.49,
      "cheio": 9.49,
      "porUnidade": 9.49,
+     "aprov": 1.0
+    },
+    {
+     "produto": "Tapioca Rocha 1Kg",
+     "preco": 11.99,
+     "cheio": 11.99,
+     "porUnidade": 11.99,
+     "aprov": 1.0
+    },
+    {
+     "produto": "Tapioca Rocha 500G",
+     "preco": 6.49,
+     "cheio": 6.49,
+     "porUnidade": 12.98,
      "aprov": 1.0
     }
    ]
@@ -5155,13 +5148,9 @@ window.OFERTAS_KOCH = {
     "produto": "Café Nescafé Dolce Gusto Kopenhagen com 10 unidades",
     "preco": 16.99,
     "porUnidade": 16.99,
-    "dia": "2026-12-24"
+    "dia": "2026-12-25"
    },
    "hist": [
-    [
-     "2026-11-24",
-     47.58
-    ],
     [
      "2026-11-25",
      39.98
@@ -5281,6 +5270,10 @@ window.OFERTAS_KOCH = {
     [
      "2026-12-24",
      16.99
+    ],
+    [
+     "2026-12-25",
+     16.99
     ]
    ],
    "opcoes": [
@@ -5369,6 +5362,13 @@ window.OFERTAS_KOCH = {
      "aprov": 1.0
     },
     {
+     "produto": "Café Pilão 252 Graus Pacote 500G",
+     "preco": 23.99,
+     "cheio": 28.99,
+     "porUnidade": 47.98,
+     "aprov": 1.0
+    },
+    {
      "produto": "Café Pilão Extra Forte Pacote 500G",
      "preco": 23.99,
      "cheio": 28.99,
@@ -5390,10 +5390,24 @@ window.OFERTAS_KOCH = {
      "aprov": 1.0
     },
     {
+     "produto": "Café Melitta Regiões Brasileiras Cerrado 250G",
+     "preco": 18.99,
+     "cheio": 21.99,
+     "porUnidade": 75.96,
+     "aprov": 1.0
+    },
+    {
      "produto": "Café Melitta Especial 500G",
      "preco": 37.99,
      "cheio": 41.99,
      "porUnidade": 75.98,
+     "aprov": 1.0
+    },
+    {
+     "produto": "Café Torrado e Moído a Vácuo Descafeinado Pilão 250G",
+     "preco": 20.99,
+     "cheio": 20.99,
+     "porUnidade": 83.96,
      "aprov": 1.0
     },
     {
@@ -5542,26 +5556,6 @@ window.OFERTAS_KOCH = {
      "preco": 25.99,
      "cheio": 25.99,
      "equiv": 14.03
-    }
-   ]
-  },
-  "Cebolinha verde, maço": {
-   "produto": "Cebolinha Verde Unidade",
-   "preco": 3.49,
-   "cheio": 3.49,
-   "equiv": 3.49,
-   "opcoes": [
-    {
-     "produto": "Cebolinha Verde Unidade",
-     "preco": 3.49,
-     "cheio": 3.49,
-     "equiv": 3.49
-    },
-    {
-     "produto": "Cebolinha Devile Hidropônico Unidade",
-     "preco": 4.99,
-     "cheio": 4.99,
-     "equiv": 4.99
     }
    ]
   },
@@ -5844,6 +5838,12 @@ window.OFERTAS_KOCH = {
      "equiv": 21.27
     },
     {
+     "produto": "Desodorante em Creme Rexona Clinical Refresh 58G",
+     "preco": 29.9,
+     "cheio": 29.9,
+     "equiv": 25.78
+    },
+    {
      "produto": "Desodorante em Creme Powder Protect Cotton Secret 45g",
      "preco": 29.9,
      "cheio": 29.9,
@@ -5873,12 +5873,6 @@ window.OFERTAS_KOCH = {
    "opcoes": [
     {
      "produto": "Detergente Líquido Suprema Limão 500Ml",
-     "preco": 1.99,
-     "cheio": 2.39,
-     "equiv": 1.99
-    },
-    {
-     "produto": "Detergente Líquido Suprema Neutro 500Ml",
      "preco": 1.99,
      "cheio": 2.39,
      "equiv": 1.99
@@ -5944,11 +5938,17 @@ window.OFERTAS_KOCH = {
    ]
   },
   "Geleia Linea sem açúcar frutas vermelhas, 230g": {
-   "produto": "Geleia De Frutas Vermelhas Zero Açúcar Ritter 260G",
-   "preco": 25.49,
-   "cheio": 25.49,
-   "equiv": 22.55,
+   "produto": "Geleia de Abacaxi Ritter Diet Vidro 260G",
+   "preco": 24.99,
+   "cheio": 24.99,
+   "equiv": 22.11,
    "opcoes": [
+    {
+     "produto": "Geleia de Abacaxi Ritter Diet Vidro 260G",
+     "preco": 24.99,
+     "cheio": 24.99,
+     "equiv": 22.11
+    },
     {
      "produto": "Geleia De Frutas Vermelhas Zero Açúcar Ritter 260G",
      "preco": 25.49,
@@ -6040,6 +6040,12 @@ window.OFERTAS_KOCH = {
      "preco": 33.99,
      "cheio": 33.99,
      "equiv": 33.99
+    },
+    {
+     "produto": "Lava Roupa Líquido Glicerina Girando Sol 3L",
+     "preco": 35.99,
+     "cheio": 35.99,
+     "equiv": 35.99
     },
     {
      "produto": "Lava Roupas Líquido Brancas e Coloridas Coco Girando Sol 3L",
@@ -6152,17 +6158,11 @@ window.OFERTAS_KOCH = {
    ]
   },
   "Macarrão instantâneo Nissin galinha caipira, 80g": {
-   "produto": "Macarrão Instantâneo Nissin Galinha Caipira 85g",
+   "produto": "Macarrao Instantaneo Nissin Galinha Caipira Picante Pacote com  85G",
    "preco": 3.29,
    "cheio": 3.29,
    "equiv": 3.1,
    "opcoes": [
-    {
-     "produto": "Macarrão Instantâneo Nissin Galinha Caipira 85g",
-     "preco": 3.29,
-     "cheio": 3.29,
-     "equiv": 3.1
-    },
     {
      "produto": "Macarrao Instantaneo Nissin Galinha Caipira Picante Pacote com  85G",
      "preco": 3.29,
@@ -6256,17 +6256,11 @@ window.OFERTAS_KOCH = {
    ]
   },
   "Milho verde Predilecta, lata 170g": {
-   "produto": "Milho Verde Bonare Lata 170G",
-   "preco": 2.39,
-   "cheio": 2.99,
-   "equiv": 2.39,
+   "produto": "Milho Verde Quero Lata 170G",
+   "preco": 3.79,
+   "cheio": 3.79,
+   "equiv": 3.79,
    "opcoes": [
-    {
-     "produto": "Milho Verde Bonare Lata 170G",
-     "preco": 2.39,
-     "cheio": 2.99,
-     "equiv": 2.39
-    },
     {
      "produto": "Milho Verde Quero Lata 170G",
      "preco": 3.79,
@@ -6286,12 +6280,6 @@ window.OFERTAS_KOCH = {
      "preco": 15.99,
      "cheio": 29.99,
      "equiv": 11.99
-    },
-    {
-     "produto": "Papel Higiênico Duetto Folha Dupla 30m com 12 Rolos",
-     "preco": 19.89,
-     "cheio": 19.89,
-     "equiv": 19.89
     },
     {
      "produto": "Papel Higiênico com 12 Rolos 30M Folha Dupla Duetto",
@@ -6573,15 +6561,15 @@ window.OFERTAS_KOCH = {
   },
   "Repolho verde, unidade": {
    "produto": "Repolho Verde Unidade",
-   "preco": 3.49,
+   "preco": 3.79,
    "cheio": 4.79,
-   "equiv": 3.49,
+   "equiv": 3.79,
    "opcoes": [
     {
      "produto": "Repolho Verde Unidade",
-     "preco": 3.49,
+     "preco": 3.79,
      "cheio": 4.79,
-     "equiv": 3.49
+     "equiv": 3.79
     }
    ]
   },
@@ -6672,12 +6660,6 @@ window.OFERTAS_KOCH = {
      "equiv": 2.79
     },
     {
-     "produto": "Sabonete em Barra Orquídeas Nivea 85g",
-     "preco": 2.79,
-     "cheio": 2.79,
-     "equiv": 2.79
-    },
-    {
      "produto": "Sabonete em Barra Toque de Baunilha Nivea 85g",
      "preco": 2.79,
      "cheio": 2.79,
@@ -6702,6 +6684,12 @@ window.OFERTAS_KOCH = {
      "equiv": 4.62
     },
     {
+     "produto": "Sabonete em Barra para Bebê Baby Delicate Care Protex 85G",
+     "preco": 4.99,
+     "cheio": 4.99,
+     "equiv": 4.99
+    },
+    {
      "produto": "Sabonete em Barra Dove Pele Sensível 90 g",
      "preco": 5.89,
      "cheio": 5.89,
@@ -6724,6 +6712,12 @@ window.OFERTAS_KOCH = {
      "preco": 23.9,
      "cheio": 23.9,
      "equiv": 11.29
+    },
+    {
+     "produto": "Sabonete em Barra Pure Milk Sensitive Promo 6 uni Nivea 90g",
+     "preco": 19.99,
+     "cheio": 27.9,
+     "equiv": 18.88
     }
    ]
   },
@@ -6812,6 +6806,12 @@ window.OFERTAS_KOCH = {
      "preco": 17.99,
      "cheio": 17.99,
      "equiv": 52.47
+    },
+    {
+     "produto": "Toalha Umedecida Mili Vita com 40 Unidades",
+     "preco": 15.39,
+     "cheio": 15.39,
+     "equiv": 53.87
     },
     {
      "produto": "Lenços Umedecidos Intimus Defesas Naturais com 16 Unidades",
