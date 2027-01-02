@@ -1,6 +1,6 @@
 // Gerado por get-ofertas.py; não edite à mão.
 window.OFERTAS_KOCH = {
- "atualizado": "01/01/2027 12:13",
+ "atualizado": "02/01/2027 09:02",
  "itens": [
   {
    "item": "Ovos",
@@ -23,10 +23,6 @@ window.OFERTAS_KOCH = {
     "dia": "2026-12-06"
    },
    "hist": [
-    [
-     "2026-12-02",
-     0.633
-    ],
     [
      "2026-12-03",
      0.633
@@ -134,6 +130,10 @@ window.OFERTAS_KOCH = {
     [
      "2027-01-01",
      0.555
+    ],
+    [
+     "2027-01-02",
+     0.555
     ]
    ],
    "opcoes": [
@@ -223,10 +223,6 @@ window.OFERTAS_KOCH = {
     "dia": "2026-12-18"
    },
    "hist": [
-    [
-     "2026-12-02",
-     33.98
-    ],
     [
      "2026-12-03",
      33.98
@@ -333,6 +329,10 @@ window.OFERTAS_KOCH = {
     ],
     [
      "2027-01-01",
+     35.98
+    ],
+    [
+     "2027-01-02",
      35.98
     ]
    ],
@@ -494,10 +494,6 @@ window.OFERTAS_KOCH = {
    },
    "hist": [
     [
-     "2026-12-02",
-     14.65
-    ],
-    [
      "2026-12-03",
      15.65
     ],
@@ -604,6 +600,10 @@ window.OFERTAS_KOCH = {
     [
      "2027-01-01",
      13.3167
+    ],
+    [
+     "2027-01-02",
+     13.3167
     ]
    ],
    "opcoes": [
@@ -650,13 +650,6 @@ window.OFERTAS_KOCH = {
      "aprov": 0.75
     },
     {
-     "produto": "Sassami Frango Canção 1Kg",
-     "preco": 19.49,
-     "cheio": 20.99,
-     "porUnidade": 19.49,
-     "aprov": 1.0
-    },
-    {
      "produto": "Coxa e Sobrecoxa Canção A Passarinho 1kg",
      "preco": 11.99,
      "cheio": 11.99,
@@ -679,6 +672,13 @@ window.OFERTAS_KOCH = {
     },
     {
      "produto": "Sassami de Frango Macedo 1Kg",
+     "preco": 20.99,
+     "cheio": 20.99,
+     "porUnidade": 20.99,
+     "aprov": 1.0
+    },
+    {
+     "produto": "Sassami Frango Canção 1Kg",
      "preco": 20.99,
      "cheio": 20.99,
      "porUnidade": 20.99,
@@ -930,6 +930,13 @@ window.OFERTAS_KOCH = {
      "aprov": 0.5
     },
     {
+     "produto": "Meio Da Asa Frango Nat 1Kg",
+     "preco": 32.99,
+     "cheio": 32.99,
+     "porUnidade": 65.98,
+     "aprov": 0.5
+    },
+    {
      "produto": "Coxa e Sobrecoxa de Frango Desossada Congelada Sadia Pacote 1Kg",
      "preco": 39.99,
      "cheio": 39.99,
@@ -970,13 +977,9 @@ window.OFERTAS_KOCH = {
     "produto": "Iogurte Natural Holandês Embalagem 1L",
     "preco": 12.99,
     "porUnidade": 12.99,
-    "dia": "2027-01-01"
+    "dia": "2027-01-02"
    },
    "hist": [
-    [
-     "2026-12-02",
-     12.99
-    ],
     [
      "2026-12-03",
      12.99
@@ -1084,6 +1087,10 @@ window.OFERTAS_KOCH = {
     [
      "2027-01-01",
      12.99
+    ],
+    [
+     "2027-01-02",
+     12.99
     ]
    ],
    "opcoes": [
@@ -1099,6 +1106,13 @@ window.OFERTAS_KOCH = {
      "preco": 19.99,
      "cheio": 19.99,
      "porUnidade": 17.3826,
+     "aprov": 1.0
+    },
+    {
+     "produto": "Iogurte Integral Danone Natural 340g",
+     "preco": 5.99,
+     "cheio": 7.49,
+     "porUnidade": 17.6176,
      "aprov": 1.0
     },
     {
@@ -1127,13 +1141,6 @@ window.OFERTAS_KOCH = {
      "preco": 10.99,
      "cheio": 10.99,
      "porUnidade": 21.98,
-     "aprov": 1.0
-    },
-    {
-     "produto": "Iogurte Integral Danone Natural 340g",
-     "preco": 7.49,
-     "cheio": 7.49,
-     "porUnidade": 22.0294,
      "aprov": 1.0
     },
     {
@@ -1187,10 +1194,6 @@ window.OFERTAS_KOCH = {
     "dia": "2026-12-08"
    },
    "hist": [
-    [
-     "2026-12-02",
-     4.29
-    ],
     [
      "2026-12-03",
      4.58
@@ -1298,6 +1301,10 @@ window.OFERTAS_KOCH = {
     [
      "2027-01-01",
      4.98
+    ],
+    [
+     "2027-01-02",
+     4.98
     ]
    ],
    "opcoes": [
@@ -1313,6 +1320,13 @@ window.OFERTAS_KOCH = {
      "preco": 4.98,
      "cheio": 4.98,
      "porUnidade": 4.98,
+     "aprov": 1.0
+    },
+    {
+     "produto": "Leite Uht Parmalat Integral Garrafa 1L",
+     "preco": 5.49,
+     "cheio": 5.49,
+     "porUnidade": 5.49,
      "aprov": 1.0
     },
     {
@@ -1373,10 +1387,6 @@ window.OFERTAS_KOCH = {
     "dia": "2026-12-06"
    },
    "hist": [
-    [
-     "2026-12-02",
-     39.9667
-    ],
     [
      "2026-12-03",
      39.9667
@@ -1484,6 +1494,10 @@ window.OFERTAS_KOCH = {
     [
      "2027-01-01",
      46.6333
+    ],
+    [
+     "2027-01-02",
+     46.6333
     ]
    ],
    "opcoes": [
@@ -1496,9 +1510,9 @@ window.OFERTAS_KOCH = {
     },
     {
      "produto": "Queijo Mussarela Veneccia Fatiado 300G",
-     "preco": 13.99,
+     "preco": 14.79,
      "cheio": 15.99,
-     "porUnidade": 46.6333,
+     "porUnidade": 49.3,
      "aprov": 1.0
     },
     {
@@ -1506,13 +1520,6 @@ window.OFERTAS_KOCH = {
      "preco": 14.49,
      "cheio": 14.49,
      "porUnidade": 51.75,
-     "aprov": 1.0
-    },
-    {
-     "produto": "Queijo Mussarela Fatiado Tirol 300g",
-     "preco": 15.99,
-     "cheio": 15.99,
-     "porUnidade": 53.3,
      "aprov": 1.0
     },
     {
@@ -1534,6 +1541,13 @@ window.OFERTAS_KOCH = {
      "preco": 16.69,
      "cheio": 16.69,
      "porUnidade": 55.6333,
+     "aprov": 1.0
+    },
+    {
+     "produto": "Queijo Mussarela Fatiado Tirol 300g",
+     "preco": 16.79,
+     "cheio": 16.79,
+     "porUnidade": 55.9667,
      "aprov": 1.0
     },
     {
@@ -1577,13 +1591,9 @@ window.OFERTAS_KOCH = {
     "produto": "Requeijão Cremoso Lac Lelo Tradicional 500G",
     "preco": 13.99,
     "porUnidade": 27.98,
-    "dia": "2027-01-01"
+    "dia": "2027-01-02"
    },
    "hist": [
-    [
-     "2026-12-02",
-     27.98
-    ],
     [
      "2026-12-03",
      27.98
@@ -1691,6 +1701,10 @@ window.OFERTAS_KOCH = {
     [
      "2027-01-01",
      27.98
+    ],
+    [
+     "2027-01-02",
+     27.98
     ]
    ],
    "opcoes": [
@@ -1713,20 +1727,6 @@ window.OFERTAS_KOCH = {
      "preco": 6.99,
      "cheio": 6.99,
      "porUnidade": 38.8333,
-     "aprov": 1.0
-    },
-    {
-     "produto": "Requeijão Cremoso Catupiry Light 400G",
-     "preco": 15.99,
-     "cheio": 18.99,
-     "porUnidade": 39.975,
-     "aprov": 1.0
-    },
-    {
-     "produto": "Requeijão Cremoso Tradicional Catupiry 400G",
-     "preco": 15.99,
-     "cheio": 18.99,
-     "porUnidade": 39.975,
      "aprov": 1.0
     },
     {
@@ -1779,13 +1779,6 @@ window.OFERTAS_KOCH = {
      "aprov": 1.0
     },
     {
-     "produto": "Requeijão Tirol Cremoso Light Copo 180G",
-     "preco": 7.99,
-     "cheio": 8.99,
-     "porUnidade": 44.3889,
-     "aprov": 1.0
-    },
-    {
      "produto": "Requeijão Cremoso com Queijo Batavo 400g",
      "preco": 17.99,
      "cheio": 17.99,
@@ -1804,6 +1797,27 @@ window.OFERTAS_KOCH = {
      "preco": 9.49,
      "cheio": 9.49,
      "porUnidade": 47.45,
+     "aprov": 1.0
+    },
+    {
+     "produto": "Requeijão Cremoso Catupiry Light 400G",
+     "preco": 18.99,
+     "cheio": 18.99,
+     "porUnidade": 47.475,
+     "aprov": 1.0
+    },
+    {
+     "produto": "Requeijão Cremoso Tradicional Catupiry 400G",
+     "preco": 18.99,
+     "cheio": 18.99,
+     "porUnidade": 47.475,
+     "aprov": 1.0
+    },
+    {
+     "produto": "Requeijão Tirol Cremoso Light Copo 180G",
+     "preco": 8.99,
+     "cheio": 8.99,
+     "porUnidade": 49.9444,
      "aprov": 1.0
     },
     {
@@ -1871,9 +1885,9 @@ window.OFERTAS_KOCH = {
     },
     {
      "produto": "Requeijão Catupiry Cremoso Tradicional Bisnaga 250G",
-     "preco": 17.99,
-     "cheio": 17.99,
-     "porUnidade": 71.96,
+     "preco": 18.49,
+     "cheio": 18.49,
+     "porUnidade": 73.96,
      "aprov": 1.0
     },
     {
@@ -1906,10 +1920,6 @@ window.OFERTAS_KOCH = {
     "dia": "2026-12-09"
    },
    "hist": [
-    [
-     "2026-12-02",
-     15.3111
-    ],
     [
      "2026-12-03",
      15.3111
@@ -2016,6 +2026,10 @@ window.OFERTAS_KOCH = {
     ],
     [
      "2027-01-01",
+     15.9778
+    ],
+    [
+     "2027-01-02",
      15.9778
     ]
    ],
@@ -2130,6 +2144,20 @@ window.OFERTAS_KOCH = {
      "preco": 14.49,
      "cheio": 14.49,
      "porUnidade": 28.98,
+     "aprov": 1.0
+    },
+    {
+     "produto": "Pão De Forma Integral Tradicional Thabrulai 400G",
+     "preco": 11.89,
+     "cheio": 11.89,
+     "porUnidade": 29.725,
+     "aprov": 1.0
+    },
+    {
+     "produto": "Pão de Forma Thabrulai 100 Integral Zero Açúcar 400G",
+     "preco": 11.99,
+     "cheio": 11.99,
+     "porUnidade": 29.975,
      "aprov": 1.0
     },
     {
@@ -2261,10 +2289,6 @@ window.OFERTAS_KOCH = {
    },
    "hist": [
     [
-     "2026-12-02",
-     3.79
-    ],
-    [
      "2026-12-03",
      3.79
     ],
@@ -2371,6 +2395,10 @@ window.OFERTAS_KOCH = {
     [
      "2027-01-01",
      4.99
+    ],
+    [
+     "2027-01-02",
+     4.99
     ]
    ],
    "opcoes": [
@@ -2400,8 +2428,8 @@ window.OFERTAS_KOCH = {
    "ref": 6.49,
    "hoje": {
     "produto": "Batata Para Conserva Kg",
-    "preco": 5.99,
-    "porUnidade": 5.99,
+    "preco": 6.99,
+    "porUnidade": 6.99,
     "aprov": 1.0
    },
    "menor30": {
@@ -2411,10 +2439,6 @@ window.OFERTAS_KOCH = {
     "dia": "2027-01-01"
    },
    "hist": [
-    [
-     "2026-12-02",
-     5.99
-    ],
     [
      "2026-12-03",
      5.99
@@ -2522,28 +2546,32 @@ window.OFERTAS_KOCH = {
     [
      "2027-01-01",
      5.99
+    ],
+    [
+     "2027-01-02",
+     6.99
     ]
    ],
    "opcoes": [
     {
      "produto": "Batata Para Conserva Kg",
-     "preco": 5.99,
-     "cheio": 5.99,
-     "porUnidade": 5.99,
+     "preco": 6.99,
+     "cheio": 6.99,
+     "porUnidade": 6.99,
      "aprov": 1.0
     },
     {
      "produto": "Batata Lavada Kg",
-     "preco": 8.49,
-     "cheio": 8.49,
-     "porUnidade": 8.49,
+     "preco": 9.49,
+     "cheio": 9.49,
+     "porUnidade": 9.49,
      "aprov": 1.0
     },
     {
      "produto": "Batata Rosa Kg",
-     "preco": 8.99,
-     "cheio": 8.99,
-     "porUnidade": 8.99,
+     "preco": 9.99,
+     "cheio": 9.99,
+     "porUnidade": 9.99,
      "aprov": 1.0
     }
    ]
@@ -2569,10 +2597,6 @@ window.OFERTAS_KOCH = {
     "dia": "2026-12-03"
    },
    "hist": [
-    [
-     "2026-12-02",
-     2.79
-    ],
     [
      "2026-12-03",
      2.79
@@ -2680,6 +2704,10 @@ window.OFERTAS_KOCH = {
     [
      "2027-01-01",
      4.99
+    ],
+    [
+     "2027-01-02",
+     4.99
     ]
    ],
    "opcoes": [
@@ -2713,10 +2741,6 @@ window.OFERTAS_KOCH = {
     "dia": "2026-12-30"
    },
    "hist": [
-    [
-     "2026-12-02",
-     7.99
-    ],
     [
      "2026-12-03",
      7.99
@@ -2824,6 +2848,10 @@ window.OFERTAS_KOCH = {
     [
      "2027-01-01",
      7.99
+    ],
+    [
+     "2027-01-02",
+     7.99
     ]
    ],
    "opcoes": [
@@ -2859,9 +2887,9 @@ window.OFERTAS_KOCH = {
    "aprovRef": 1.0,
    "ref": 4.99,
    "hoje": {
-    "produto": "Cenoura Kg",
-    "preco": 7.99,
-    "porUnidade": 7.99,
+    "produto": "Cenoura Orgânica Vivaris 500G",
+    "preco": 11.99,
+    "porUnidade": 23.98,
     "aprov": 1.0
    },
    "menor30": {
@@ -2871,10 +2899,6 @@ window.OFERTAS_KOCH = {
     "dia": "2026-12-10"
    },
    "hist": [
-    [
-     "2026-12-02",
-     3.99
-    ],
     [
      "2026-12-03",
      3.99
@@ -2982,16 +3006,13 @@ window.OFERTAS_KOCH = {
     [
      "2027-01-01",
      7.99
+    ],
+    [
+     "2027-01-02",
+     23.98
     ]
    ],
    "opcoes": [
-    {
-     "produto": "Cenoura Kg",
-     "preco": 7.99,
-     "cheio": 7.99,
-     "porUnidade": 7.99,
-     "aprov": 1.0
-    },
     {
      "produto": "Cenoura Orgânica Vivaris 500G",
      "preco": 11.99,
@@ -3022,10 +3043,6 @@ window.OFERTAS_KOCH = {
     "dia": "2026-12-10"
    },
    "hist": [
-    [
-     "2026-12-02",
-     31.7529
-    ],
     [
      "2026-12-03",
      31.7529
@@ -3133,6 +3150,10 @@ window.OFERTAS_KOCH = {
     [
      "2027-01-01",
      35.2824
+    ],
+    [
+     "2027-01-02",
+     35.2824
     ]
    ],
    "opcoes": [
@@ -3144,21 +3165,21 @@ window.OFERTAS_KOCH = {
      "aprov": 0.85
     },
     {
-     "produto": "Alho Alhofree Pacote 200G",
-     "preco": 11.99,
-     "cheio": 11.99,
-     "porUnidade": 59.95,
-     "aprov": 1.0
-    },
-    {
      "produto": "Alho Planalto 200G",
-     "preco": 11.99,
+     "preco": 9.99,
      "cheio": 11.99,
-     "porUnidade": 59.95,
+     "porUnidade": 49.95,
      "aprov": 1.0
     },
     {
      "produto": "Alho Santa Cucina 200G",
+     "preco": 9.99,
+     "cheio": 11.99,
+     "porUnidade": 49.95,
+     "aprov": 1.0
+    },
+    {
+     "produto": "Alho Alhofree Pacote 200G",
      "preco": 11.99,
      "cheio": 11.99,
      "porUnidade": 59.95,
@@ -3182,22 +3203,18 @@ window.OFERTAS_KOCH = {
    "aprovRef": 1.0,
    "ref": 13.5196,
    "hoje": {
-    "produto": "Extrato de Tomate Elefante 300G Embalagem Econômica",
-    "preco": 4.99,
-    "porUnidade": 16.6333,
+    "produto": "Extrato de Tomate Bonare 300G",
+    "preco": 3.19,
+    "porUnidade": 10.6333,
     "aprov": 1.0
    },
    "menor30": {
     "produto": "Extrato de Tomate Bonare 300G",
     "preco": 3.19,
     "porUnidade": 10.6333,
-    "dia": "2026-12-29"
+    "dia": "2027-01-02"
    },
    "hist": [
-    [
-     "2026-12-02",
-     24.0935
-    ],
     [
      "2026-12-03",
      24.0935
@@ -3305,9 +3322,20 @@ window.OFERTAS_KOCH = {
     [
      "2027-01-01",
      16.6333
+    ],
+    [
+     "2027-01-02",
+     10.6333
     ]
    ],
    "opcoes": [
+    {
+     "produto": "Extrato de Tomate Bonare 300G",
+     "preco": 3.19,
+     "cheio": 3.19,
+     "porUnidade": 10.6333,
+     "aprov": 1.0
+    },
     {
      "produto": "Extrato de Tomate Elefante 300G Embalagem Econômica",
      "preco": 4.99,
@@ -3330,24 +3358,17 @@ window.OFERTAS_KOCH = {
      "aprov": 1.0
     },
     {
-     "produto": "Extrato Tomate Elefante Original 300G",
-     "preco": 6.99,
-     "cheio": 7.49,
-     "porUnidade": 23.3,
-     "aprov": 1.0
-    },
-    {
-     "produto": "Extrato Tomate Elefante Só Tomate 300G",
-     "preco": 6.99,
-     "cheio": 7.49,
-     "porUnidade": 23.3,
-     "aprov": 1.0
-    },
-    {
      "produto": "Extrato Tomate Elefante 535G",
      "preco": 12.89,
      "cheio": 12.89,
      "porUnidade": 24.0935,
+     "aprov": 1.0
+    },
+    {
+     "produto": "Extrato Tomate Elefante Original 300G",
+     "preco": 7.49,
+     "cheio": 7.49,
+     "porUnidade": 24.9667,
      "aprov": 1.0
     },
     {
@@ -3384,13 +3405,9 @@ window.OFERTAS_KOCH = {
     "produto": "Tomate Kg",
     "preco": 14.99,
     "porUnidade": 14.99,
-    "dia": "2027-01-01"
+    "dia": "2027-01-02"
    },
    "hist": [
-    [
-     "2026-12-02",
-     19.99
-    ],
     [
      "2026-12-03",
      19.99
@@ -3498,6 +3515,10 @@ window.OFERTAS_KOCH = {
     [
      "2027-01-01",
      14.99
+    ],
+    [
+     "2027-01-02",
+     14.99
     ]
    ],
    "opcoes": [
@@ -3595,10 +3616,6 @@ window.OFERTAS_KOCH = {
    },
    "hist": [
     [
-     "2026-12-02",
-     3.29
-    ],
-    [
      "2026-12-03",
      3.29
     ],
@@ -3705,6 +3722,10 @@ window.OFERTAS_KOCH = {
     [
      "2027-01-01",
      5.29
+    ],
+    [
+     "2027-01-02",
+     5.29
     ]
    ],
    "opcoes": [
@@ -3716,10 +3737,10 @@ window.OFERTAS_KOCH = {
      "aprov": 1.0
     },
     {
-     "produto": "Banana Prata Cultivando Vidas Orgânico Pacote 800G",
-     "preco": 6.49,
-     "cheio": 6.49,
-     "porUnidade": 8.1125,
+     "produto": "Banana Branca Kg",
+     "preco": 5.99,
+     "cheio": 5.99,
+     "porUnidade": 5.99,
      "aprov": 1.0
     },
     {
@@ -3774,10 +3795,6 @@ window.OFERTAS_KOCH = {
    },
    "hist": [
     [
-     "2026-12-02",
-     7.79
-    ],
-    [
      "2026-12-03",
      7.79
     ],
@@ -3883,6 +3900,10 @@ window.OFERTAS_KOCH = {
     ],
     [
      "2027-01-01",
+     9.99
+    ],
+    [
+     "2027-01-02",
      9.99
     ]
    ],
@@ -3925,10 +3946,6 @@ window.OFERTAS_KOCH = {
    },
    "hist": [
     [
-     "2026-12-02",
-     5.99
-    ],
-    [
      "2026-12-03",
      5.99
     ],
@@ -4035,6 +4052,10 @@ window.OFERTAS_KOCH = {
     [
      "2027-01-01",
      9.99
+    ],
+    [
+     "2027-01-02",
+     9.99
     ]
    ],
    "opcoes": [
@@ -4068,10 +4089,6 @@ window.OFERTAS_KOCH = {
     "dia": "2026-12-04"
    },
    "hist": [
-    [
-     "2026-12-02",
-     5.99
-    ],
     [
      "2026-12-03",
      5.99
@@ -4179,6 +4196,10 @@ window.OFERTAS_KOCH = {
     [
      "2027-01-01",
      7.99
+    ],
+    [
+     "2027-01-02",
+     7.99
     ]
    ],
    "opcoes": [
@@ -4219,10 +4240,6 @@ window.OFERTAS_KOCH = {
     "dia": "2026-12-30"
    },
    "hist": [
-    [
-     "2026-12-02",
-     3.79
-    ],
     [
      "2026-12-03",
      3.79
@@ -4330,6 +4347,10 @@ window.OFERTAS_KOCH = {
     [
      "2027-01-01",
      4.79
+    ],
+    [
+     "2027-01-02",
+     4.79
     ]
    ],
    "opcoes": [
@@ -4377,10 +4398,6 @@ window.OFERTAS_KOCH = {
     "dia": "2026-12-17"
    },
    "hist": [
-    [
-     "2026-12-02",
-     21.725
-    ],
     [
      "2026-12-03",
      21.725
@@ -4487,6 +4504,10 @@ window.OFERTAS_KOCH = {
     ],
     [
      "2027-01-01",
+     29.7556
+    ],
+    [
+     "2027-01-02",
      29.7556
     ]
    ],
@@ -4623,13 +4644,9 @@ window.OFERTAS_KOCH = {
     "produto": "Tapioca Damazia Goma para Preparo 900g",
     "preco": 7.99,
     "porUnidade": 8.8778,
-    "dia": "2027-01-01"
+    "dia": "2027-01-02"
    },
    "hist": [
-    [
-     "2026-12-02",
-     8.8778
-    ],
     [
      "2026-12-03",
      8.8778
@@ -4737,6 +4754,10 @@ window.OFERTAS_KOCH = {
     [
      "2027-01-01",
      8.8778
+    ],
+    [
+     "2027-01-02",
+     8.8778
     ]
    ],
    "opcoes": [
@@ -4791,10 +4812,6 @@ window.OFERTAS_KOCH = {
     "dia": "2026-12-26"
    },
    "hist": [
-    [
-     "2026-12-02",
-     39.58
-    ],
     [
      "2026-12-03",
      39.58
@@ -4902,6 +4919,10 @@ window.OFERTAS_KOCH = {
     [
      "2027-01-01",
      37.78
+    ],
+    [
+     "2027-01-02",
+     37.78
     ]
    ],
    "opcoes": [
@@ -4920,58 +4941,9 @@ window.OFERTAS_KOCH = {
      "aprov": 1.0
     },
     {
-     "produto": "Café Clássico Torrado Damasco 500G",
-     "preco": 22.99,
-     "cheio": 28.99,
-     "porUnidade": 45.98,
-     "aprov": 1.0
-    },
-    {
-     "produto": "Café Damasco Intenso Pacote 500G",
-     "preco": 22.99,
-     "cheio": 28.99,
-     "porUnidade": 45.98,
-     "aprov": 1.0
-    },
-    {
-     "produto": "Café em Pó Damasco Extra Forte a Vácuo 500G",
-     "preco": 22.99,
-     "cheio": 28.99,
-     "porUnidade": 45.98,
-     "aprov": 1.0
-    },
-    {
      "produto": "Café Melitta Extra Forte Caixa 500G",
      "preco": 22.99,
      "cheio": 29.99,
-     "porUnidade": 45.98,
-     "aprov": 1.0
-    },
-    {
-     "produto": "Café Pilão 252 Graus Pacote 500G",
-     "preco": 22.99,
-     "cheio": 28.99,
-     "porUnidade": 45.98,
-     "aprov": 1.0
-    },
-    {
-     "produto": "Café Pilão Extra Forte Pacote 500G",
-     "preco": 22.99,
-     "cheio": 28.99,
-     "porUnidade": 45.98,
-     "aprov": 1.0
-    },
-    {
-     "produto": "Café Pilão Intenso Pacote 500G",
-     "preco": 22.99,
-     "cheio": 28.99,
-     "porUnidade": 45.98,
-     "aprov": 1.0
-    },
-    {
-     "produto": "Café Pilão Tradicional Pacote 500G",
-     "preco": 22.99,
-     "cheio": 28.99,
      "porUnidade": 45.98,
      "aprov": 1.0
     },
@@ -5502,6 +5474,12 @@ window.OFERTAS_KOCH = {
      "preco": 2.39,
      "cheio": 2.39,
      "equiv": 2.39
+    },
+    {
+     "produto": "Detergente Líquido Ypê Platinum 500Ml",
+     "preco": 3.59,
+     "cheio": 3.59,
+     "equiv": 3.59
     }
    ]
   },
@@ -5658,25 +5636,19 @@ window.OFERTAS_KOCH = {
    ]
   },
   "Lava-roupas Girando Sol, 3L": {
-   "produto": "Lava Roupas Líquido Omo Lavagem Perfeita 3l",
-   "preco": 29.99,
-   "cheio": 44.99,
-   "equiv": 29.99,
+   "produto": "Lava Roupas Líquido Brilhante Limpeza Total 5L",
+   "preco": 45.99,
+   "cheio": 45.99,
+   "equiv": 27.59,
    "opcoes": [
     {
+     "produto": "Lava Roupas Líquido Brilhante Limpeza Total 5L",
+     "preco": 45.99,
+     "cheio": 45.99,
+     "equiv": 27.59
+    },
+    {
      "produto": "Lava Roupas Líquido Omo Lavagem Perfeita 3l",
-     "preco": 29.99,
-     "cheio": 44.99,
-     "equiv": 29.99
-    },
-    {
-     "produto": "Lava Roupas Líquido Omo Lavanda 3l",
-     "preco": 29.99,
-     "cheio": 44.99,
-     "equiv": 29.99
-    },
-    {
-     "produto": "Lava Roupas Líquido Omo Puro Cuidado 3l",
      "preco": 29.99,
      "cheio": 44.99,
      "equiv": 29.99
@@ -5689,6 +5661,12 @@ window.OFERTAS_KOCH = {
     },
     {
      "produto": "Lava Roupas Líquido Brilhante Limpeza Total 3L",
+     "preco": 33.99,
+     "cheio": 33.99,
+     "equiv": 33.99
+    },
+    {
+     "produto": "Lava Roupas Líquido Aquafast Ternura 3L",
      "preco": 33.99,
      "cheio": 33.99,
      "equiv": 33.99
@@ -5736,12 +5714,6 @@ window.OFERTAS_KOCH = {
      "equiv": 41.97
     },
     {
-     "produto": "Lava Roupas Líquido Aquafast Total Clean 1l",
-     "preco": 13.99,
-     "cheio": 15.99,
-     "equiv": 41.97
-    },
-    {
      "produto": "Sabão Líquido Tixan Ypê Maciez Refil 900ml",
      "preco": 13.99,
      "cheio": 13.99,
@@ -5772,16 +5744,16 @@ window.OFERTAS_KOCH = {
      "equiv": 49.63
     },
     {
-     "produto": "Sabão Líquido Refil Omo Lavanda 900ml",
-     "preco": 14.89,
-     "cheio": 14.89,
-     "equiv": 49.63
-    },
-    {
      "produto": "Lava Roupas Líquido Omo Ação Total Ciclo Rápido 750Ml",
      "preco": 14.99,
      "cheio": 17.99,
      "equiv": 59.96
+    },
+    {
+     "produto": "Sabão Líquido OMO Roupas Finas e Delicadas Original 900 ml",
+     "preco": 17.99,
+     "cheio": 17.99,
+     "equiv": 59.97
     },
     {
      "produto": "Lava Roupas Líquido Omo Ação Cuidado Ciclo Rápido 1,4L",
@@ -5838,6 +5810,12 @@ window.OFERTAS_KOCH = {
      "preco": 3.29,
      "cheio": 3.29,
      "equiv": 3.1
+    },
+    {
+     "produto": "Macarrão Instantâneo Nissin Galinha Caipira com Tomate Turma do Chico Bento 75g",
+     "preco": 3.39,
+     "cheio": 3.39,
+     "equiv": 3.62
     },
     {
      "produto": "Macarrão Instantâneo Yakissoba Galinha Caipira Original Nissin U.F.O. Bandeja 93g",
@@ -5968,6 +5946,12 @@ window.OFERTAS_KOCH = {
      "preco": 19.99,
      "cheio": 19.99,
      "equiv": 19.99
+    },
+    {
+     "produto": "Papel Higiênico Personal Folha Dupla 30m Leve 16 Pague 15",
+     "preco": 28.99,
+     "cheio": 28.99,
+     "equiv": 21.74
     },
     {
      "produto": "Papel Higiênico Fofinho Absolute Folha Dupla 30m Leve 16 Pague 15",
@@ -6274,22 +6258,22 @@ window.OFERTAS_KOCH = {
    ]
   },
   "Requeijão Tirol cheddar, 180g": {
-   "produto": "Requeijão Cremoso Cheddar Tirol 180G",
-   "preco": 7.99,
-   "cheio": 8.99,
-   "equiv": 7.99,
+   "produto": "Requeijão Cremoso Tirol Sabor Cheddar Bisnaga 400G",
+   "preco": 17.89,
+   "cheio": 17.89,
+   "equiv": 8.05,
    "opcoes": [
-    {
-     "produto": "Requeijão Cremoso Cheddar Tirol 180G",
-     "preco": 7.99,
-     "cheio": 8.99,
-     "equiv": 7.99
-    },
     {
      "produto": "Requeijão Cremoso Tirol Sabor Cheddar Bisnaga 400G",
      "preco": 17.89,
      "cheio": 17.89,
      "equiv": 8.05
+    },
+    {
+     "produto": "Requeijão Cremoso Cheddar Tirol 180G",
+     "preco": 8.99,
+     "cheio": 8.99,
+     "equiv": 8.99
     },
     {
      "produto": "Requeijão Lac Lelo Sabor Cheddar Bisnaga 400G",
@@ -6372,12 +6356,6 @@ window.OFERTAS_KOCH = {
      "equiv": 4.62
     },
     {
-     "produto": "Sabonete em Barra Hidratante NIVEA Pure Milk Sensitive 90g",
-     "preco": 4.89,
-     "cheio": 4.89,
-     "equiv": 4.62
-    },
-    {
      "produto": "Sabonete em Barra para Bebê Baby Delicate Care Protex 85G",
      "preco": 4.99,
      "cheio": 4.99,
@@ -6400,6 +6378,12 @@ window.OFERTAS_KOCH = {
      "preco": 23.9,
      "cheio": 23.9,
      "equiv": 11.29
+    },
+    {
+     "produto": "Sabonete em Barra Hidratante NIVEA Leite Promo 6 uni 85g",
+     "preco": 13.99,
+     "cheio": 13.99,
+     "equiv": 13.99
     },
     {
      "produto": "Sabonete em Barra Pure Milk Sensitive Promo 6 uni Nivea 90g",
@@ -6460,6 +6444,12 @@ window.OFERTAS_KOCH = {
      "preco": 11.49,
      "cheio": 11.49,
      "equiv": 11.49
+    },
+    {
+     "produto": "Toalha Umedecida Cottonbaby Cuidado da Pele 100 Unidades",
+     "preco": 8.99,
+     "cheio": 10.99,
+     "equiv": 12.59
     },
     {
      "produto": "Toalha Umedecida Mili Baby Com 100 Unidades",
